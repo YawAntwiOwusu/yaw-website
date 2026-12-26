@@ -13,7 +13,7 @@ Do not write the em dash character (Unicode U+2014), `&mdash;`, `&#8212;`, or `&
 
 - Page copy, headings, and UI labels
 - Metadata, Open Graph tags, and JSON-LD
-- Notes, First Domain pages, emails, and admin UI
+- Notes, emails, and UI
 - `llms.txt`, `llms-full.txt`, and other generated text files
 - Comments that ship with the project
 

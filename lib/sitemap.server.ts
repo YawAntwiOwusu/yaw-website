@@ -1,7 +1,5 @@
-import { eq } from "drizzle-orm";
 import { getAllNotes } from "@/lib/notes";
 import { SITE_URL } from "@/lib/site";
-import { getDb, winners } from "@/lib/firstdomain/db";
 
 type SitemapEntry = {
   loc: string;
@@ -17,33 +15,8 @@ function escapeXml(value: string): string {
     .replaceAll("'", "&apos;");
 }
 
-async function publishedWinnerEntries(): Promise<SitemapEntry[]> {
-  const db = getDb();
-  if (!db) return [];
-
-  try {
-    const rows = await db
-      .select({
-        slug: winners.slug,
-        updatedAt: winners.updatedAt,
-      })
-      .from(winners)
-      .where(eq(winners.published, true));
-
-    return rows.map((winner) => ({
-      loc: `${SITE_URL}/firstdomain/winners/${winner.slug}`,
-      lastmod: winner.updatedAt
-        ? new Date(winner.updatedAt).toISOString().slice(0, 10)
-        : undefined,
-    }));
-  } catch {
-    return [];
-  }
-}
-
 export async function buildSitemapXml(): Promise<string> {
   const notes = getAllNotes();
-  const winnerEntries = await publishedWinnerEntries();
 
   const entries: SitemapEntry[] = [
     { loc: `${SITE_URL}/` },
@@ -53,10 +26,6 @@ export async function buildSitemapXml(): Promise<string> {
       loc: `${SITE_URL}/${note.slug}`,
       lastmod: note.datePublished,
     })),
-    { loc: `${SITE_URL}/firstdomain` },
-    { loc: `${SITE_URL}/firstdomain/builders` },
-    { loc: `${SITE_URL}/firstdomain/winners` },
-    ...winnerEntries,
   ];
 
   const urls = entries
