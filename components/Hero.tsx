@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "vessel-react";
 
 interface HeroProps {
   className?: string;

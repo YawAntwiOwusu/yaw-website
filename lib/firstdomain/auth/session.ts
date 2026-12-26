@@ -1,3 +1,5 @@
+import "@/lib/load-env.server";
+
 export const ADMIN_SESSION_COOKIE = "fd_admin_session";
 export const SESSION_DURATION_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 
@@ -23,7 +25,6 @@ async function hmacSign(payload: string, secret: string): Promise<string> {
     key,
     encoder.encode(payload)
   );
-  // base64url encode without Buffer so this works in the edge runtime too
   let binary = "";
   for (const byte of new Uint8Array(signature)) {
     binary += String.fromCharCode(byte);
@@ -58,10 +59,19 @@ export async function verifySessionToken(
   const expected = await hmacSign(expiry, secret);
   if (expected.length !== signature.length) return false;
 
-  // Constant-time comparison
   let mismatch = 0;
   for (let i = 0; i < expected.length; i++) {
     mismatch |= expected.charCodeAt(i) ^ signature.charCodeAt(i);
   }
   return mismatch === 0;
+}
+
+export function sessionCookieHeader(token: string, request: Request) {
+  const secure = new URL(request.url).protocol === "https:" ? "; Secure" : "";
+  return `${ADMIN_SESSION_COOKIE}=${token}; HttpOnly; Path=/; SameSite=Lax; Max-Age=${SESSION_DURATION_MS / 1000}${secure}`;
+}
+
+export function clearSessionCookieHeader(request: Request) {
+  const secure = new URL(request.url).protocol === "https:" ? "; Secure" : "";
+  return `${ADMIN_SESSION_COOKIE}=; HttpOnly; Path=/; SameSite=Lax; Max-Age=0${secure}`;
 }

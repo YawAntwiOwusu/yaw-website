@@ -1,9 +1,9 @@
-import { redirect } from "next/navigation";
+import { redirect } from "@/lib/http";
 
-export const metadata = {
-  title: "Check Domain Availability",
-};
+export function load() {
+  redirect("/firstdomain#search");
+}
 
 export default function CheckDomainPage() {
-  redirect("/firstdomain#search");
+  return null;
 }

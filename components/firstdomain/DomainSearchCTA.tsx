@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/lib/navigation";
 import { DomainChecker } from "@/components/firstdomain/DomainChecker";
 import { setSelectedDomain } from "@/lib/firstdomain/application-draft";
 

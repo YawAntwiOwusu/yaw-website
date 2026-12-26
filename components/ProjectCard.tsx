@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
-import Image from "next/image";
+import { Link } from "vessel-react";
+import Image from "@/components/SiteImage";
 import { useState } from "react";
 import { Project } from "@/types/project";
 

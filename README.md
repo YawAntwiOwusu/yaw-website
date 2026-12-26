@@ -1,86 +1,108 @@
-# Yaw Website
+# Your Vessel app
 
-A professional Next.js portfolio website for Yaw - Operator, Designer & Entrepreneur.
+Run `npm run dev`. Vessel prints the local URL and opens it in your browser when the server is ready. Click **Add a star** twice. In `app/page.tsx`, change `"Hello"` to `"Welcome"` and save. The greeting should change with both stars still visible.
 
-## Tech Stack
+## Deploy to Vercel
 
-- **Next.js 14** - React framework with App Router
-- **TypeScript** - Type-safe development
-- **Tailwind CSS** - Utility-first CSS framework
-- **React 18** - UI library
+Commit your app with `Dockerfile.vercel`, `.dockerignore`, `.vercelignore` and `package-lock.json`. Import the repository in [Vercel](https://vercel.com/new). Set **Root Directory** to the folder containing `package.json`. Use the **Container** preset, leave the build and output overrides off, and select **Deploy**.
 
-## Getting Started
+The container runs the regular `npm run build` and `vessel start` server. Blood handles HTTP. Node.js runs React, loaders, actions and API routes with your production dependencies. The container serves on port 80 by default. Use Vercel environment variables for secrets and external storage for persistent data.
 
-### Prerequisites
+The [Vercel Container runtime](https://vercel.com/docs/functions/runtimes/container) is in beta. Set `VESSEL_ORIGIN` to your public HTTPS origin for same-origin forms. Keep packages imported at runtime in `dependencies`. The image includes the build and production dependencies. Copy any other files your app reads at runtime into the final stage.
 
-- Node.js 18+ and npm/yarn/pnpm
+## Export a static site
 
-### Installation
+Run `npm run export` locally to inspect `dist/index.html` or upload `dist/` to a static host. Keep `dist/` and `.vessel/` out of Git. The files in `public/` are assets such as icons.
 
-1. Install dependencies:
+The starter runs `vessel export`. Fixed pages without loaders export automatically. On a fixed page with a public loader, add `export const prerender = true`. Use a [Vessel server](https://vesseljs.com/deployment#render) for per-request data, cookies and writes.
 
-```bash
-npm install
-# or
-yarn install
-# or
-pnpm install
+## Add your first dynamic route
+
+Save this as `app/hello/[name]/page.tsx` and open `/hello/Emi`.
+
+```tsx
+import { Link, type LoadContext, type PageProps } from "vessel-react"
+
+export function load({ params }: LoadContext<"name">) {
+  return { name: params.name }
+}
+
+export default function Page({ data }: PageProps<typeof load>) {
+  return <main><h1>Hello, {data.name}</h1><Link href="/">Home</Link></main>
+}
 ```
 
-2. Run the development server:
+`load` runs on the server. The browser receives the return value, so leave out secrets. Put private imports in `*.server.ts` and use them only from loaders, path generators or API handlers.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+To prerender the example, add this to the same file and run `npm run export`. Open `dist/hello/Emi/index.html` to inspect the result.
+
+```ts
+export function generateStaticParams() {
+  return [{ name: "Emi" }, { name: "Han" }]
+}
 ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+For `app/docs/[...slug]/page.tsx`, use `LoadContext<never, "slug">` and return entries such as `{ slug: ["guides", "routing"] }`. A catch-all captures one or more segments. A literal or single parameter takes precedence at the same position.
 
-## Project Structure
+Only the listed paths are exported. The HTML contains public loader results and hydrates without an extra request. Set `VESSEL_ORIGIN` to your public origin when generating absolute URLs. A static feed such as `app/rss.xml/route.ts` can export `prerender = true` and a single GET returning status 200 with only a Content-Type header.
 
-```
-yaw-website/
-├── app/                    # Next.js App Router
-│   ├── layout.tsx         # Root layout
-│   ├── page.tsx           # Homepage
-│   ├── notes/             # Notes page
-│   │   └── page.tsx
-│   ├── about/             # About page
-│   │   └── page.tsx
-│   └── globals.css        # Global styles
-├── components/            # React components
-│   ├── Header.tsx        # Site header with logo and navigation
-│   ├── Logo.tsx          # Logo component
-│   ├── Navigation.tsx    # Navigation links
-│   ├── Hero.tsx          # Hero section
-│   └── SocialLinks.tsx   # Social media links
-├── public/               # Static assets
-└── ...config files
+Vessel renders one path at a time by default. If each path fetches independent data, try `npm run export -- --concurrency 4` to render up to four paths per route at once. Choose a number from 1 to 16 that your data source can handle.
+
+## Customize routing
+
+Add `app/404.tsx` for missing pages and `app/error.tsx` for unexpected failures. Both export a default component with `ErrorPageProps` and receive `data.status`, `data.title` and `data.detail` inside the root layout. Omit `load` on these pages.
+
+Add `vessel.config.json` at the app root to configure the server. The first matching redirect wins, keeps the query string and sends 307 by default or 308 with `permanent: true`. The slash policy accepts `"always"`, `"never"` or the default `"ignore"`.
+
+```json
+{
+  "redirects": [{ "source": "/hi/[name]", "destination": "/hello/[name]" }],
+  "trailingSlash": "never"
+}
 ```
 
-## Available Scripts
+On a static host, configure redirects, slash rules and the status codes for `404.html` and `500.html` there. The standalone executable currently lacks custom error pages, catch-all routes and routing configuration.
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm start` - Start production server
-- `npm run lint` - Run ESLint
+## Commands
 
-## Features
+| Goal | Command |
+| --- | --- |
+| Develop without opening the browser | `npm run dev -- --no-open` |
+| Develop on a specific port | `npm run dev -- --port 4000` |
+| Check TypeScript | `npm run check` |
+| Inspect a route | `npm run explain -- /hello/Emi` |
+| Export static pages to `dist/` | `npm run export` |
+| Build in `.vessel/build/` and serve | `npm run build && npm start` |
+| Serve a build on a specific port | `PORT=4000 npm start` |
+| Create an experimental executable | `npm run build -- --standalone` |
 
-- ✅ Responsive design
-- ✅ TypeScript for type safety
-- ✅ Tailwind CSS for styling
-- ✅ Component-based architecture
-- ✅ SEO-friendly metadata
-- ✅ Clean, professional design
+By default, `npm run dev` and `npm start` try port 3000, then 3001, 3002 and so on until one is free. Both print the URL. The `--port` flag (or `-p`) overrides the `PORT` environment variable. If the requested port is busy, Vessel exits with an error. Set the port to `0` to let the operating system choose.
 
-## Customization
+In development, choose **Copy error** in the error dialog to copy the details. Press `Esc` to minimize it and select the error count to reopen it. Save your fix to retry.
 
-Update social links, content, and styling in the respective component files:
-- Social links: `app/page.tsx`
-- Hero content: `components/Hero.tsx`
-- Styling: `tailwind.config.ts` and `app/globals.css`
+The dev terminal shows the failing step and source location when available. To include private exception messages, run `npm run dev -- --debug`. These can contain secrets. Keep the terminal private and restart without the flag when done.
 
+Commit the lockfile. On another machine, run `npm ci --ignore-scripts --include=dev --include=optional` using a patched Node.js release (22.24.0 or newer) and npm 10+. Blood is bundled for Apple silicon and glibc Linux on ARM64 and x64. To use the direct Node renderer run `npm run dev -- --engine node` or `npm start -- --engine node`.
+
+The standalone executable embeds V8 and supports a subset of Node APIs. Use the ordinary build for apps that depend on native Node addons.
+
+## Before you deploy
+
+- Keep the dev server local. Serve only `dist/` for static sites. Keep credentials, logs and private data outside public assets and build outputs.
+- Treat every field returned by a page loader as visible to the browser. Check permissions on the server for each request. Protect cookie-based writes against CSRF and never share a public cache entry across signed-in users.
+- Behind a proxy, set `VESSEL_ORIGIN=https://shop.example` in the server environment and restart. Use your public hostname and include the port if it is nonstandard. Leave out paths. Build absolute links with `new URL("/orders", request.url)` in loaders and route handlers. Vessel strips incoming forwarding headers.
+- Terminate TLS at the proxy and validate the hostname there. Keep Blood and standalone listeners on a trusted network.
+- Set a referrer policy and test a content security policy for your app at the proxy. Check the [deployment guide](https://vesseljs.com/deployment) before exposing a service.
+
+## Check the production output
+
+Production can skip hydration when a page and its layouts contain only literal JSX. Run `npm run explain -- /` after a build to inspect the initial JavaScript. The interactive starter uses React in the browser.
+
+The first standalone build downloads only the selected runtime. For an offline build, prepare the runtime while connected.
+
+```sh
+./node_modules/.bin/vessel runtime --target linux-x64
+npm run build -- --standalone --target linux-x64 --offline
+```
+
+The other targets are `linux-arm64` and `darwin-arm64`. Build the macOS executable on a Mac with `codesign`. Omit `--target` in both commands to use the current platform. Set `VESSEL_RUNTIME_CACHE` to reuse the runtime across build jobs.

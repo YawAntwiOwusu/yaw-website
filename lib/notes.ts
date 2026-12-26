@@ -1,6 +1,6 @@
 import { Note, NoteCategory } from "@/types/note";
 
-/* Generated from Google Doc backup + featured + inline images under public/images/Articles backup picture/#N/
+/* Generated from Google Doc backup + featured + inline images under public/images/Articles backup picture/note-N/
  * Paragraphs follow each export line; 2+ blank lines → .note-doc-section-gap (see globals.css).
  * Regenerate: node scripts/generate-notes-from-doc-export.mjs <path-to-export.txt>
  */
@@ -11,7 +11,7 @@ export const notes: Note[] = [
     title: "The Ghanaian Podcast ecosystem in the lens of a Podcaster",
     category: "Podcasting" as NoteCategory,
     datePublished: "2019-08-03",
-    featuredImage: "/images/Articles%20backup%20picture/%231/1520090716383.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-1/1520090716383.jpeg",
     content: `
     <p>I originally submitted this article on September 6, 2017, and it was first published on www.ameyawdebrah.com</p>
       <p>The revolution of private radio in Ghana started in early 1995 with a bold step by Kwasi Twum current CEO of Multimedia group to start the first private radio Joy FM which was followed by a few others and many joined to what we call an active and booming radio industry not just in influence but in revenue. And currently there is yet another rise in the audio production scene which industry experts predict might put some radio stations out of business and that is Podcasts.</p>
@@ -44,7 +44,7 @@ export const notes: Note[] = [
     title: "The Ghanaian Artiste is equipped with Technology tools for exposure",
     category: "Music" as NoteCategory,
     datePublished: "2019-08-03",
-    featuredImage: "/images/Articles%20backup%20picture/%232/yaw-antwi-owusu-music-articles.png",
+    featuredImage: "/images/Articles%20backup%20picture/note-2/yaw-antwi-owusu-music-articles.png",
     content: `
     <p>I originally submitted this article on January 19, 2018, and it was first published on www.technovagh.com</p>
       <p>The way music is consumed has grown over the years globally and Ghana is part of that music consumption story. Music streaming sites, digital stores, social media, and analytical tools have helped make the local music industry become a better one. It has also given musicians so much power than ever before. Today, it would seem that the local Ghanaian musician doesn’t really need a traditional record label deal to pursue a musical career in Ghana.</p>
@@ -54,7 +54,7 @@ export const notes: Note[] = [
       <p>In Ghana, musicians are constantly defining their brand with their logos, and conceptual art covers. Most of these inputs are distributed through social media and websites of musicians.</p>
       <p>To know more about their target audience and in trying to get a wider reach, some artists have signed onto music monitoring platforms such as Qisimah and Ghud Music which gives them analytical data of their music.</p>
       <h3>New Media</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%232/yaw-antwi-owusu-music-articles-2.png" alt="yaw antwi owusu music articles 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-2/yaw-antwi-owusu-music-articles-2.png" alt="yaw antwi owusu music articles 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p class="note-doc-section-gap" aria-hidden="true"></p>
       <p>The fast rise of Kwesi Arthur in the music scene is evident that becoming your own media is substantial to the career of the New Ghanaian Artiste. Kwesi Arthur is believed to have started music in his high school days but took it more seriously when he got on Groundup Charle, a platform dedicated to sharing music talent from Africa.</p>
       <p>Kwesi Arthur released a lot of rap videos on Youtube which earned him quite the following and also featured international acts like Suli Breaks. Even though he wasn’t signed to a record label, he released Live From Nkrumah (EP) for his audience on Apple Music and other digital stores.</p>
@@ -74,16 +74,16 @@ export const notes: Note[] = [
     title: "My Graphic Design lecturing experience at Kwahu Ridge SHTS",
     category: "Personal Life" as NoteCategory,
     datePublished: "2019-09-27",
-    featuredImage: "/images/Articles%20backup%20picture/%233/Yaw-Antwi-Owusu-at-Kwahu-Ridge-SHTS-as-Graphic-Design-teacher.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-3/Yaw-Antwi-Owusu-at-Kwahu-Ridge-SHTS-as-Graphic-Design-teacher.jpg",
     content: `
     <h3>Me with third-year Graphic Design students of Kwahu Ridge SHTS</h3>
       <p>This month, I spent two weeks on the Kwahu Ridge SHTS campus volunteering as a Graphic Design teacher.</p>
       <p>It was indeed a great experience lecturing in entrepreneurial skills in Graphic Design as well as introducing the students to digital design.</p>
       <p>Volunteering Graphic Design teacher for the next 10 days at Kwahu Ridge SHTS.</p>
       <p>It feels good to be back.</p>
-      <p>— OY ?? (@OYAntwi) September 10, 2019</p>
+      <p>- OY ?? (@OYAntwi) September 10, 2019</p>
       <h3>Why I volunteered</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%233/Yaw-Antwi-Owusu-at-Kwahu-Ridge-SHTS-as-Graphic-Design-teacher-2.jpg" alt="Yaw Antwi Owusu at Kwahu Ridge SHTS as Graphic Design teacher 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-3/Yaw-Antwi-Owusu-at-Kwahu-Ridge-SHTS-as-Graphic-Design-teacher-2.jpg" alt="Yaw Antwi Owusu at Kwahu Ridge SHTS as Graphic Design teacher 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>In October 2009, I gained admission to Kwahu Ridge SHTS. Later on in 2013, I graduated with a High school diploma in Visual Arts (WASSCE).</p>
       <p>After high school, I entered the Technical University. Upon completion, I began a career as a designer with a focus on digital content by working for two major media corporations which have greatly impacted my life.</p>
       <p>But I remember clearly back as a student at Kwahu Ridge SHTS studying Visual Arts - I had little to no information about the various programs at the University level that I could offer and even at which of the institutions. I was clueless about the career options I could explore after school and how to even get there.</p>
@@ -105,7 +105,7 @@ export const notes: Note[] = [
     title: "I facilitated a webinar on Building a website with Wordpress",
     category: "Personal Life" as NoteCategory,
     datePublished: "2020-05-19",
-    featuredImage: "/images/Articles%20backup%20picture/%234/Stats-on-Yaw-Antwi-Owusu-Webinar.png",
+    featuredImage: "/images/Articles%20backup%20picture/note-4/Stats-on-Yaw-Antwi-Owusu-Webinar.png",
     content: `
     <p>Somewhere last two weeks I received a WhatsApp message from a very good friend of mine who I am currently building a website for, she said &quot;Hey, Can you facilitate a session on building websites online? &quot;</p>
       <p>I was like yes but for who? She gave me the details, we suggested a name for, decided the duration for the webinar and she said: &quot;someone is gonna contact you&quot;. So some days later I got a message for Yaa from Mobile Library Project and the deal was on, I will be facilitating a webinar on Building a website with Wordpress.</p>
@@ -125,7 +125,7 @@ export const notes: Note[] = [
     title: "2020, the year I truly became Yaw Antwi Owusu",
     category: "Personal Life" as NoteCategory,
     datePublished: "2021-03-14",
-    featuredImage: "/images/Articles%20backup%20picture/%235/2020-goes-home.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-5/2020-goes-home.jpg",
     content: `
     <p>This is a farewell message to 2020, the most challenging and fantastic year I have had yet, and a welcome note to 2021.</p>
       <p>Indeed 2020 will be gone soon but will never be forgotten to me.</p>
@@ -154,7 +154,7 @@ export const notes: Note[] = [
     title: "My name is Yaw Antwi Owusu and I can be whatever I want to be!",
     category: "Personal Life" as NoteCategory,
     datePublished: "2021-03-22",
-    featuredImage: "/images/Articles%20backup%20picture/%236/IMG_20210322_105852_321.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-6/IMG_20210322_105852_321.jpg",
     content: `
     <p>Me assisting as a Videographer to help cover an event.</p>
       <p>In JHS, one morning our headmistress at our daily assembly before classes begins asked us to look into our palms and tell her what we saw.</p>
@@ -170,7 +170,7 @@ export const notes: Note[] = [
     title: "I exit my mid-20s in style and a lot more fearless",
     category: "Personal Life" as NoteCategory,
     datePublished: "2021-03-24",
-    featuredImage: "/images/Articles%20backup%20picture/%237/Yaw-Antwi-Owusu-1-scaled.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-7/Yaw-Antwi-Owusu-1-scaled.jpg",
     content: `
     <p>Hey there, welcome to my little corner. I turned 27 yesterday, March 24th, 2021, which was a calm day. In as much as I enjoyed the love from family, friends, and colleagues, I did a lot of reflections on my life.</p>
       <p>I reflected on my life before this huge milestone of 27, the bold steps I took in the past, and some of the opportunities I lost because of fear of the unknown. At this moment, I feel proud of myself and look forward to an exciting future. I am currently on a self-journey, aiming to become a T-Shaped marketer, or as Silicon Valley folks call it, a Growth Marketer. I am teaching myself with the help of some paid and free courses on the internet, which have made me a better person these past few months. As of recent, I boldly share my opinions without fear of being judged. And though I care about what people think about me, I must say it now has little to no influence on my life. I am living the life I want and deserve. Also, pertaining to my professional life, I am on a journey of building a digital creative program for individuals interested in a career in design. Please anticipate a write-up about this development in my next note.</p>
@@ -185,7 +185,7 @@ export const notes: Note[] = [
     title: "I quit media for a career in technology",
     category: "Personal Life" as NoteCategory,
     datePublished: "2022-01-15",
-    featuredImage: "/images/Articles%20backup%20picture/%238/Yaw-Antwi-Owusu-Featured-image.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-8/Yaw-Antwi-Owusu-Featured-image.jpg",
     content: `
     <h3>Yaw Antwi Owusu shot by Elowel Pixels</h3>
       <p>In 2015, Kojo Amoako Nzoley offered me my first full-time job in Media as an Online Executive for Focus1 media in Takoradi, a week before getting into Takoradi Technical University to study Commercial Arts. I was in charge of designing graphics, and helping with online and social media management. Working with Focus1 media was the foundation of my perception of what corporate life is; becoming organized, relating to people, and meeting deadlines. Kojo was a great boss and friend.</p>
@@ -210,14 +210,14 @@ export const notes: Note[] = [
     title: "We built an MVP in six weeks, in the process we used 25 tools",
     category: "Personal Life" as NoteCategory,
     datePublished: "2022-04-01",
-    featuredImage: "/images/Articles%20backup%20picture/%239/Somto-pitching-Egaloe-at-MEST-Africa-Guest-Lecture-weekend-1-2048x1365.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-9/Somto-pitching-Egaloe-at-MEST-Africa-Guest-Lecture-weekend-1-2048x1365.jpg",
     content: `
     <h3>Somto Chike-Nwaka pitching Egaloe at Q1 Guest Lecture Weekend at MEST Africa</h3>
       <p>It’s already been three months into my tech journey at MEST Africa. These three months have been challenging, fun, and inspiring. I have learned and experienced a whole new world. I wrote my first line of code in Dart and set up Python on my MacBook. I designed my first mobile and web experience, among others, but the key highlight for me was teaming up for our Capstone project.</p>
       <p>At MEST Africa, Capstone projects are simulation projects where EITs team up in groups of three or four, find a real-life problem, validate it and build a solution that works all in six weeks.</p>
       <p>I teamed up with two amazing teammates; Somto Chike-Nwaka who leads Business Development and Operations and Shulammite Joyful John who leads Technology and Finance. I served as the Product and Team lead.</p>
       <h3>Team Egaloe at MEST Africa Guest Lecture Weekend</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%239/Egaloe-at-MEST-Africa-capstone-guest-lecture-weekend-2048x1365.jpg" alt="Egaloe at MEST Africa capstone guest lecture weekend 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-9/Egaloe-at-MEST-Africa-capstone-guest-lecture-weekend-2048x1365.jpg" alt="Egaloe at MEST Africa capstone guest lecture weekend 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>We identified a problem in the education sector in Sub-Saharan Africa and built our solution around that prpblem. According to available data, out of the 98% of students who study in primary schools, only 9% make it into the tertiary level and only 6% graduate. Tellingly, people with senior high school education have the highest rate of unemployment in Ghana.</p>
       <p>To reduce unemployment, every senior high school graduate must be employable at the very least. To ensure this, we built a digital education platform called Egaloe that distributes courses/programs from accredited institutions and industry-leading companies in English and native languages to equip secondary school students with employable skills.</p>
       <p>I plan to write a four-part series that breaks down the whole Capstone experience from idea to pitch. In the first part which you are reading now, I will highlight 25 tools we used in the process of building our MVP and after this I will write about the following;</p>
@@ -256,7 +256,7 @@ export const notes: Note[] = [
     title: "Kwahu Easter Festival 2022 was memorable but it could even get better",
     category: "Personal Life" as NoteCategory,
     datePublished: "2022-04-25",
-    featuredImage: "/images/Articles%20backup%20picture/%2310/Kwahu-Easter-Festival-2022-was-memorable-but-it-could-even-get-better.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-10/Kwahu-Easter-Festival-2022-was-memorable-but-it-could-even-get-better.jpg",
     content: `
     <p>If you have followed my work for a while now, you will have noticed that I am a proud Kwahu. Last weekend I went home for the Kwahu Easter Festival with a couple of my friends from MEST Africa. That was the first time I was in Kwahu for the Easter festival since 2013 and I must say that a lot of things has changed.</p>
       <p>In this note I talk about some of the things I liked and those I think could be improved;</p>
@@ -267,7 +267,7 @@ export const notes: Note[] = [
       <p>2. Kwahu State Book launch did the magic</p>
       <p>View this post on Instagram</p>
       <p>A post shared by Proud of Kwahu (@_madeinkwahu_)</p>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2310/Dampare-in-Kwahu-2048x1365.jpg" alt="Dampare in Kwahu 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-10/Dampare-in-Kwahu-2048x1365.jpg" alt="Dampare in Kwahu 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>The launch of the Kwahu State Book which was strategically scheduled during the Easter festival was a great one, bringing dignitaries to experience Kwahu Easter. It was also an opportunity to showcase the rich Kwahu culture to the world.</p>
       <p>3. Kwahu Dwaso was the official souvenir market</p>
       <p class="note-doc-section-gap" aria-hidden="true"></p>
@@ -275,7 +275,7 @@ export const notes: Note[] = [
       <p>4. Brands beyond beverages didn’t really tap into the festival</p>
       <p>View this post on Instagram</p>
       <p>A post shared by Chipper Cash Ghana (@chippercashapp_gh)</p>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2310/Ghana-Police-Exhibit-in-Kwah-2-2048x1365.jpg" alt="Ghana Police Exhibit in Kwah 2 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-10/Ghana-Police-Exhibit-in-Kwah-2-2048x1365.jpg" alt="Ghana Police Exhibit in Kwah 2 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>There were a lot of street carnivals. For people who love loud music, this was a great festival and there were a lot of brand activations for beverages. I think a lot more people come to Kwahu during easter and brands and marketers must tap into that, it will be a great place to put your brand in the faces of people.</p>
       <p>5. Ghana Police wasn’t only promoting peace but marketing the force as an ideal professional option</p>
       <p class="note-doc-section-gap" aria-hidden="true"></p>
@@ -285,7 +285,7 @@ export const notes: Note[] = [
       <p>6. The celebration was decentralized</p>
       <p>View this post on Instagram</p>
       <p>A post shared by Rock City Hotel (@rock.cityhotel)</p>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2310/IMG_2791-2048x1365.jpg" alt="IMG 2791 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-10/IMG_2791-2048x1365.jpg" alt="IMG 2791 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>I went to about 6 towns. The previous Easter festival had most of the activities only at Obemeng, Atibie, and Mpreaso. But this year it was decentralized. There were pockets of activities across various towns, in Nkwatia, Rock City was buzzing, in Twenedurase caves were busy and in Tafo the food joints near the waterfalls were very busy.</p>
       <p>7. Kwahus are hospitable people</p>
       <p class="note-doc-section-gap" aria-hidden="true"></p>
@@ -301,8 +301,8 @@ export const notes: Note[] = [
       <p>Kwahu ooo Kwahu! #VisitKwahu</p>
     
       <div class="note-extra-images mt-12 space-y-8 max-w-full not-prose">
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2310/Kwahu-Dwaso-2022-2048x1365.jpg" alt="Kwahu Dwaso 2022 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2310/Kwahuu-toursim-boomed.jpg" alt="Kwahuu toursim boomed" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-10/Kwahu-Dwaso-2022-2048x1365.jpg" alt="Kwahu Dwaso 2022 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-10/Kwahuu-toursim-boomed.jpg" alt="Kwahuu toursim boomed" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       </div>`,
     excerpt: "If you have followed my work for a while now, you will have noticed that I am a proud Kwahu. Last weekend I went home for the Kwahu Easter Festival with a couple of my friends from MEST Africa. That was the first time I…",
   },
@@ -311,7 +311,7 @@ export const notes: Note[] = [
     title: "2022 in review; the year I got into tech",
     category: "Personal Life" as NoteCategory,
     datePublished: "2023-01-16",
-    featuredImage: "/images/Articles%20backup%20picture/%2311/Yaw-Antwi-Owusu-Co-founders-of-Ubadi-Technologies-1920x1440.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-11/Yaw-Antwi-Owusu-Co-founders-of-Ubadi-Technologies-1920x1440.jpg",
     content: `
     <p>Happy new year to you, and thank you for clicking to read this note. This is my 2022 in review. It was exciting, challenging, encouraging, and refreshing.</p>
       <p>Let me re-introduce myself, in case you are a new reader here. I am Yaw Antwi Owusu, a Believer in Christ, Youth Advocate, and a Pan-African who works in tech as a Product designer and startup founder. I quit my job in media in December 2021 to pursue my goal of building a career in tech.</p>
@@ -321,21 +321,21 @@ export const notes: Note[] = [
       <p>In January, I got an invitation to the inaugural edition of the Kwahu State Dinner, attended by the president of Ghana, His Excellency Nana Akufo Addo, Kwahumanhene Daasebre Akuamoah Agyapong II, and political and business leaders.</p>
       <p>At the event, I was celebrated as one of the top 100 personalities of Kwahu descent doing well in various industries in Ghana. It was an honor, and I will like to thank the MP for Mpraeso constituency, Hon. Davis Ansah Opoku and Executive Director of the National Schools Inspectorate Authority (NaSIA), Dr. Hilda Ampadu, for the opportunity.</p>
       <h3>Building a stronger relationship with God</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2311/Yaw-Antwi-Owusu-at-Aburi-Botanical-Gardens--2048x1365.jpeg" alt="Yaw Antwi Owusu at Aburi Botanical Gardens 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-11/Yaw-Antwi-Owusu-at-Aburi-Botanical-Gardens--2048x1365.jpeg" alt="Yaw Antwi Owusu at Aburi Botanical Gardens 2048x1365" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>View this post on Instagram</p>
       <p>A post shared by Yaw Antwi Owusu (@yawantwiowusu)</p>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2311/MEST-Africa-Class-of-2022-1920x1280.jpeg" alt="MEST Africa Class of 2022 1920x1280" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-11/MEST-Africa-Class-of-2022-1920x1280.jpeg" alt="MEST Africa Class of 2022 1920x1280" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>I can boldly say that my relationship with God grew in 2022; my prayer life saw an improvement and my knowledge and faith in God and His works and word became stronger. I fellowshipped a lot at Grace Centre, and God answered a prayer I had been praying for so long.</p>
       <p>I was very glad I had the support I needed to build this relationship with God. I would like to thank my Pastor and mentor, Ps. Mawuli Tsikata, and my family for their support.</p>
       <h3>Starting and graduating from the MEST Africa EIT program</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2311/Yaw-Antwi-Owusu-at-Kwahu-State-Dinner-2022-1920x1190.jpg" alt="Yaw Antwi Owusu at Kwahu State Dinner 2022 1920x1190" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-11/Yaw-Antwi-Owusu-at-Kwahu-State-Dinner-2022-1920x1190.jpg" alt="Yaw Antwi Owusu at Kwahu State Dinner 2022 1920x1190" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>MEST Power ft. Class of 2022 &amp; Faculty</p>
       <p>After quitting my job in media, I got into MEST Africa’s EIT program which lasted for eight months.</p>
       <p>During the program, I wrote my first line of dart code, met business partners, built life-long friendships, learned a lot about building a software company, teamed up to build three MVPs, was mentored by some brilliant minds, and learned a lot about myself.</p>
       <h3>Met co-founders and started building Ubadi Technologies</h3>
       <p>Ubadi founder ft. Yaw, Somto, Poga &amp; Philip</p>
       <p>During the MEST program, I met my co-founders Somto, Poga, and Philip. These three have unique personalities, and I am glad to have connected with them.</p>
-      <p>Together we did some fun things like walking through the Nkofieho Caves and climbing Mount Afadjato. We also brainstormed ideas for our business, talked to teenagers &amp; parents to validate our ideas, pitched our ideas to investors, built our product — the Ubadi App, and have finally started and incorporated Ubadi Technologies.</p>
+      <p>Together we did some fun things like walking through the Nkofieho Caves and climbing Mount Afadjato. We also brainstormed ideas for our business, talked to teenagers &amp; parents to validate our ideas, pitched our ideas to investors, built our product, the Ubadi App, and have finally started and incorporated Ubadi Technologies.</p>
       <h3>Traveled across seven new regions in Ghana</h3>
       <p>I did a lot of local traveling in 2022. I visited seven new regions for work, volunteering activities, and fun.</p>
       <h3>* Oti Region</h3>
@@ -349,14 +349,14 @@ export const notes: Note[] = [
       <h3>I got into tech as a product designer and a startup founder</h3>
       <p>View this post on Instagram</p>
       <p>A post shared by Yaw Antwi Owusu (@yawantwiowusu)</p>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2311/Ubadi-founders-1920x1280.jpg" alt="Ubadi founders 1920x1280" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-11/Ubadi-founders-1920x1280.jpg" alt="Ubadi founders 1920x1280" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>If you have ever been on my Twitter timeline on @YawAntwiOwusu, you may have noticed my popular note, “I quit media for a career in technology”. It finally happened in 2022.</p>
       <p>I started Ubadi Technologies with my co-founders Somto, Poga, and Philip, and we are working tirelessly on our business and product. At Ubadi, we are looking at increasing the financial inclusion brackets for teenagers across Africa through our advocacy activities and the Ubadi App, which will be launched later in 2023.</p>
       <p>Apart from Ubadi Technologies, I accepted an offer from Altavia Design, a software design and development agency in Ghana as a Product Designer. At Altavia Design, I got to design and ship experiences for brands like MTN Ghana and Saving Grains, thanks to Kelvin Tyron for the opportunity.</p>
       <p>I went to my first Product Designer and User Experience professional meetup by UX Ghana and went to the maiden Fintech Ecosystem Meetup at Zeepay HQ. I also spoke as a speaker on a Twitter space organized by Utiva.</p>
       <h3>Bonus: I had a viral tweet</h3>
       <p>Can we imagine what could possibly happen if first year Visual arts students in SHS are introduced to design softwares like Figma, Photoshop, Illustrator or After Effects?</p>
-      <p>— Yaw ?? (@YawAntwiOwusu) May 15, 2022</p>
+      <p>- Yaw ?? (@YawAntwiOwusu) May 15, 2022</p>
       <p>Because of the products I worked on at MEST, I interacted with young people in 2022 during business validation research and product testing activities.</p>
       <p>Out of some of the bright conversations I had with these young people, I tweeted about what could happen if we began teaching teenagers relevant skills for the future, and it appears many felt it was a thought in the right direction.</p>
       <p>I am looking forward to a brighter 2023 where my relationship with God grows even stronger, and in my career and business, I am looking to have a fruitful year as a founder and product designer. Lastly, I hope to share a lot of learning points I gather through my work in the coming years to help impact bright minds.</p>
@@ -369,35 +369,35 @@ export const notes: Note[] = [
     title: "Product management and growth is up next…",
     category: "Personal Life" as NoteCategory,
     datePublished: "2024-11-03",
-    featuredImage: "/images/Articles%20backup%20picture/%2312/Yaw-Antwi-Owusu-Product-Development-and-Growth-Specialist.jpg",
+    featuredImage: "/images/Articles%20backup%20picture/note-12/Yaw-Antwi-Owusu-Product-Development-and-Growth-Specialist.jpg",
     content: `
-    <p>It’s been over 50 sprints, hundreds of features shipped across five major products, and thousands of team calls — all in the pursuit of creating better digital experiences.</p>
+    <p>It’s been over 50 sprints, hundreds of features shipped across five major products, and thousands of team calls, all in the pursuit of creating better digital experiences.</p>
       <p>Last week marked the end of my two-year journey at Dexwin, and as I wrap up my final sprint, I’m incredibly grateful for the opportunities I’ve had here. Over the past two years and two months, I’ve had the privilege to design user experiences for some exciting products that impact millions. Among them were the MyMTN app, MTN Pulse, MTN Hoods, MTN E-Shop, and Saving Grains app. Each project taught me something new, and each challenge helped me grow as a product designer and leader.</p>
       <p>I am proud of the amount of users I empower in my line of work where I focused on designing intuitive and accessible experiences that bring digital solutions closer to everyone across multiple demographics and platforms, from young Ghanaians using MTN Pulse to rural communities benefiting from Saving Grains.</p>
       <p>I worked with a talented team across MTN Ghana, and I was able to help launch and iterate on features that now serve millions of users delivering impact at scale and increasing revenues. From streamlined user flows to visually engaging interfaces and impactful user testing and research, each element was crafted to make users’ digital interactions smoother and more valuable.</p>
-      <p>My role gave me the opportunity to work with brilliant engineers, product managers from MTN Ghana, founders and senior executives at Savings Grains and colleague product designers internally. I’m grateful to each of my teammates for their insights and dedication — we achieved so much because of our shared passion for innovation.</p>
-      <p>Looking ahead after an incredible two years of designing digital experience — filled with valuable lessons, countless sprints, and amazing team collaborations — I’m excited to be stepping into a new challenge in product management and growth for a fintech.</p>
+      <p>My role gave me the opportunity to work with brilliant engineers, product managers from MTN Ghana, founders and senior executives at Savings Grains and colleague product designers internally. I’m grateful to each of my teammates for their insights and dedication. We achieved so much because of our shared passion for innovation.</p>
+      <p>Looking ahead after an incredible two years of designing digital experience, filled with valuable lessons, countless sprints, and amazing team collaborations, I’m excited to be stepping into a new challenge in product management and growth for a fintech.</p>
       <p>It’s a big step forward, and I’m grateful for the experiences that have shaped my journey so far.</p>
       <p>Thank you to everyone who’s been a part of my journey so far!</p>
       <p>Looking forward to applying everything I’ve learned to make a meaningful impact in my next chapter.</p>
       <h3>Cheers,</h3>
       <p>Yaw.</p>`,
-    excerpt: "It’s been over 50 sprints, hundreds of features shipped across five major products, and thousands of team calls — all in the pursuit of creating better digital experiences. Last week marked the end of my two-year…",
+    excerpt: "It’s been over 50 sprints, hundreds of features shipped across five major products, and thousands of team calls, all in the pursuit of creating better digital experiences. Last week marked the end of my two-year…",
   },
   {
     slug: "why-i-dont-network-traditionally-and-how-you-can-try-too",
     title: "Why I don't network traditionally and how you can try too.",
     category: "Thoughts" as NoteCategory,
     datePublished: "2025-08-11",
-    featuredImage: "/images/Articles%20backup%20picture/%2313/1765143453729.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-13/1765143453729.jpeg",
     content: `
     <p>Networking is one of the power tools of mankind, meeting new people, supporting initiatives, and building great connections. Traditional networking is reaching out to everyone and anyone you can at events, via social media, or through introductions.</p>
       <p>The approach works in the moment, but most times it doesn't create a long-lasting impression that makes one unforgettable.</p>
       <p>So then, how do you network untraditionally?</p>
       <p>1. Networking untraditionally at events</p>
-      <p>I am an introvert, which means my social battery is very low on most days. This also means I have to be very tactical when I am at events. For every event I attend for networking purposes, I always have a mental list of personalities I'd like to meet and those I have to meet. With this approach, every &quot;hi&quot; and &quot;hello&quot; is very tactical and goal-oriented. I don't use up all my social battery and go home without results. Usually at events, depending on my goal, I do brief introductions, have small talk, and lastly, establish a means of contact — and that's it for the day.</p>
+      <p>I am an introvert, which means my social battery is very low on most days. This also means I have to be very tactical when I am at events. For every event I attend for networking purposes, I always have a mental list of personalities I'd like to meet and those I have to meet. With this approach, every &quot;hi&quot; and &quot;hello&quot; is very tactical and goal-oriented. I don't use up all my social battery and go home without results. Usually at events, depending on my goal, I do brief introductions, have small talk, and lastly, establish a means of contact, and that's it for the day.</p>
       <p>2. Networking untraditionally by providing value first</p>
-      <p>When I was in Uni, my colleagues and I wanted to start a podcast, but we had a big challenge: we didn't have a studio. At the time, podcast studios weren't easy to find. So, what did we do? We reached out to the Manager of our Campus Radio station with the idea to create a website for their outfit — in return, they'd give us airtime for our podcast. Guess what? It worked. Now, Mr. Anim is one of my trusted contacts in the media space in Takoradi. Every time I visit Takoradi, I pass by his office to say hi. He has supported a lot of my projects since, and I have also done the same for him.</p>
+      <p>When I was in Uni, my colleagues and I wanted to start a podcast, but we had a big challenge: we didn't have a studio. At the time, podcast studios weren't easy to find. So, what did we do? We reached out to the Manager of our Campus Radio station with the idea to create a website for their outfit. In return, they'd give us airtime for our podcast. Guess what? It worked. Now, Mr. Anim is one of my trusted contacts in the media space in Takoradi. Every time I visit Takoradi, I pass by his office to say hi. He has supported a lot of my projects since, and I have also done the same for him.</p>
       <p>3. Networking untraditionally by building big projects</p>
       <p>Building big projects requires you to do big things and some of those big things will have you meeting people you normally wouldn't have a reason to meet. Since we started Insights Lab (Building Bytes) with my founding partners Akweley, Caleb, and Poga, the work has required me to build relationships with people who are equally on the same journey as us. This isn't about &quot;networking up&quot; with CEOs of Ghana's biggest tech organisations, but about meeting and building connections with friends who are also building big projects in their early stages. Some of these people are now good friends, and if I wasn't building something like Building Bytes, I might never have seen the need to know them.</p>
       <p>4. Networking untraditionally by volunteering</p>
@@ -411,14 +411,14 @@ export const notes: Note[] = [
     title: "Why Caring about your work changes the Results you get",
     category: "Thoughts" as NoteCategory,
     datePublished: "2025-08-18",
-    featuredImage: "/images/Articles%20backup%20picture/%2314/1755502670717.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-14/1755502670717.jpeg",
     content: `
     <p>My take and experience with caring when it comes to work is a bit spiritual but hear me out.</p>
       <p>Caring about your work means going beyond the bare minimum. It's not just about doing the task in front of you, but owning the results as if your name is stamped on them.</p>
       <p>Outside of my work at Daakye Digital, where I handle product development operations, I also lead the team at Insights Lab, the creators of Building Bytes, Ghana's most relevant tech platform.</p>
       <p>Back in November, through the support of Hubtel Academy, we started publishing videos from our podcast episodes. For two months, the views were average. At the start of this year, we decided to push harder. We changed our publishing format, introduced a rule that every episode must have three thumbnail options, and experimented with catchphrases. By the second video of this experiment, we had our first 1k+ views.</p>
       <h3>What we changed on YouTube</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2314/in%20note%20image.png" alt="in note image" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-14/in%20note%20image.png" alt="in note image" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>A snapshot of published videos from Building Bytes.</p>
       <p>If we didn't care, we would have just blamed the algorithm and kept doing the same thing. But by putting in extra effort, even to the point of doing ten iterations for a single thumbnail, we saw results. I believe the universe has a way of rewarding that kind of effort.</p>
       <p>The same applied in my day job. Earlier this year, I was tasked with researching an emerging fintech vertical. Desk research gave me the basics, but no concrete numbers. It would have been easy to stop there. Instead, I reached out to multiple sources, had conversations with leaders in the space, and eventually got the data I needed not from a report, but a casual chat with one of those leaders. Again, caring pushed me further, and the answers came.</p>
@@ -434,7 +434,7 @@ export const notes: Note[] = [
     title: "Why action and results always win",
     category: "Thoughts" as NoteCategory,
     datePublished: "2025-08-25",
-    featuredImage: "/images/Articles%20backup%20picture/%2315/1756110163115.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-15/1756110163115.jpeg",
     content: `
     <p>I love strategy work, but what I love even more is strategy in motion, strategy that breeds desirable results for all stakeholders.</p>
       <p>For much of my early life, I was a dreamer. I would build entire businesses in my head, mapping out ideas and even writing down plans. My first media project never launched, but when I got to university, things changed; I became both a dreamer and a builder. I didn't just imagine things; I got to work. After years of dreaming and building, I can confidently say: action and results always win, even when the results aren't exactly what you hoped for.</p>
@@ -467,11 +467,11 @@ export const notes: Note[] = [
     title: "Don't launch another waitlist, not in 2025 or after",
     category: "Product Musings" as NoteCategory,
     datePublished: "2025-12-01",
-    featuredImage: "/images/Articles%20backup%20picture/%2316/featured%20image.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-16/featured%20image.jpeg",
     content: `
     <p>Waitlists, as widely known, are one of the &quot;easiest&quot; ways to validate a problem, but they do only half the job. In my first startup, Ubadi, after doing rigorous market research where I led my team to host three focus group discussions and gather over 200 entries for our survey on finance for families with a focus on teenagers, we built a simple landing page to collect email addresses. It was the perfect thing to do as a first-time founder and before this AI era, but it isn't anymore.</p>
       <h3>Ubadi on the ground</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2316/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-16/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>What the waitlist did for us was to collect potential customers' email addresses, but there was no validation metric that they would either use the product when it was ready or even pay for it.</p>
       <p>Technology is increasingly becoming easy to build, consumers' taste is rising fast, and you need more than just a couple of email addresses to validate market interest.</p>
       <p>So then, what makes waitlists so not 2025 (or near 2026), and how can you do better?</p>
@@ -484,16 +484,16 @@ export const notes: Note[] = [
       <p>2. Waitlists are easy to build and create fake momentum</p>
       <p>Momentum is the lifeblood of startups, revenue, customer usage, investor interest, onboarding an excellent founding team, shipping product, etc. Going the waitlist route means your waitlist becomes version zero of your product, and every customer who registers becomes a boost to your confidence as a founder edging close to pre-PMF… but in the grand scheme of things, those adrenaline spikes are fake and mean less.</p>
       <p>I have been here. I have designed decks and proudly put the number of waitlisters as &quot;traction.&quot; But was it?</p>
-      <p>In the early days, real traction feeds into real momentum, which then pre-tests your systems before you hit version one. This means your product will have to push a little harder to get a version zero that helps you answer questions A, B and C; engineering will have to push harder and build version zero so it doesn't break just yet; business and sales will have to sell version zero. This actually requires everyone to push the envelope while we all wait for polished version one — and it also gets the consumer working, testing and using version zero.</p>
+      <p>In the early days, real traction feeds into real momentum, which then pre-tests your systems before you hit version one. This means your product will have to push a little harder to get a version zero that helps you answer questions A, B and C; engineering will have to push harder and build version zero so it doesn't break just yet; business and sales will have to sell version zero. This actually requires everyone to push the envelope while we all wait for polished version one, and it also gets the consumer working, testing and using version zero.</p>
       <p>And that's real momentum. Teams are moving, consumers are testing and using, and customer interest intensity is being accurately measured.</p>
       <p>Instead of a waitlist, I have adopted the version zero mentality, a version that isn't the product just yet, but also isn't a waitlist. I have piloted this in two products: one I led product operations for and another I founded.</p>
       <h3>Kero</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2316/inner%202.png" alt="inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-16/inner%202.png" alt="inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>Version zero mentality at Kero.</p>
       <p>Kero was a platform to help businesses in Ghana formalise their operations seamlessly from the comfort of their homes and get it done on time in just three steps. After leading market research for it and talking to business owners who had registered businesses and those interested in formalising theirs, it was validated that yes, this is a platform consumers are willing to pay for, in theory. But we had to validate it.</p>
       <p>I led the team to build a simple fixed-screen landing page that did just one thing: collect leads of people who wanted to register their business and pay for it. The version zero worked, but it also tested the capacity of the team, and that's where it failed. The market was ready, but the team wasn't.</p>
       <h3>Printmote</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2316/inner%203.jpeg" alt="inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-16/inner%203.jpeg" alt="inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>Version zero mentality at Printmote.</p>
       <p>After implementing version zero in gathering customer-interest intensity at Kero, when I decided to build the infrastructure that powers the print economy in Africa, I used the same VZ mentality here. I built a version of the platform that allowed customers to simply send their print order to Printmote and get it printed and delivered to their doorstep. The first version was built one weekend using Cursor and on June 1st, the product was live and ready to be tested.</p>
       <p>There were no waitlist moments, not because we couldn't have built one, but because it would have served no purpose. Printmote, even with its version zero, has generated significant revenue that validates far more than any number of email addresses we would have gathered from a waitlist.</p>
@@ -507,7 +507,7 @@ export const notes: Note[] = [
     title: "What prepares you for the next level? Everything does!",
     category: "Thoughts" as NoteCategory,
     datePublished: "2025-12-08",
-    featuredImage: "/images/Articles%20backup%20picture/%2317/featured%20image.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-17/featured%20image.jpeg",
     content: `
     <p>The thought that everything we do prepares us for the next level is a dangerous thought, but it's also the truth.</p>
       <p>In 2016 when I started a social enterprise at Takoradi Technical University which led me to create and produce my first podcast, the Young and Ambitious Show, little did I know that was going to be the project that would catch the eye of my sponsor Philip Ashon, and my first boss at Citi FM, Pastor Mawuli Tsikata, to get my role at Citi FM months before NSS had begun.</p>
@@ -515,14 +515,14 @@ export const notes: Note[] = [
       <p>These two instances, creating a podcast as a university student and producing a radio show, had little direct influence on preparing me for my supposed next level then, but guess what those two instances did? And hence why I say it's dangerous. It means we can't half any opportunity that has our names on it, and it also means every opportunity is equally important, even including the ones we don't like.</p>
       <p>Then how do we make the most of everything as we level up?</p>
       <h3>Where to begin</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2317/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-17/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>1. Know your interests and recruit witnesses</p>
       <p>To know your interests will mean you will have to try many things, to know what comes naturally or at least know what you enjoy and what you don't. This will mean picking up projects that align with your believed interests to diagnose your interest barometer.</p>
       <p>In the university, while I was still working on my podcast, I interned at an advertising agency to test my interest barometer in working with an agency. The experience made it pretty clear to me that I wouldn't enjoy being a designer at an agency, so I scaled down on that interest.</p>
       <p>Knowing your interests matter because, as the premise for this article says, everything prepares us for our next level, so you must ensure you are registering points in your area of interest, and then you have witnesses who see them and can advocate to make your next level happen.</p>
       <p>Recruiting witnesses could be in the form of putting out self-initiated projects in your discipline or networking untraditionally. Both help you build reference points in people's minds, and when it's time for your next level, you can easily tap into these witnesses in the form of persons and projects.</p>
       <h3>Every season counts</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2317/Inner%202.jpeg" alt="Inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-17/Inner%202.jpeg" alt="Inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>2. Do your best work in every season</p>
       <p>Life is generally in three seasons: sowing, waiting, and blooming. It is so easy to do your best work in the blooming seasons where everything is right, you are working on the perfect projects and have the nicest bosses, but guess what? All the other seasons are training grounds for bigger and better next levels.</p>
       <p>I strongly believe every next level begins in the sowing season, where most times your efforts don't really mean much, neither does it impact much. In this moment, we may be tempted to half-ass our work; after all, no one sees us and even if we don't show, not much will change. But it is in these seasons that prepare us for the next levels, meaning we have to do our best work just as we would if we were already on our desired next level.</p>
@@ -530,7 +530,7 @@ export const notes: Note[] = [
       <p>I researched the hell out of it, coordinated reviews and timelines, and managed stakeholders from all angles, MTN's internal teams, technical vendors, and designers from Dexwin. We shipped the project and life moved on.</p>
       <p>Two years later, I joined Daakye Digital and we launched Adtones, a VAS and audio advertising platform in Ghana and with MTN Ghana. I am no longer new to VAS, neither to working with MTN Ghana's teams.</p>
       <h3>Connect the dots</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2317/Inner%203.jpeg" alt="Inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-17/Inner%203.jpeg" alt="Inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>3. Reflect often so you can connect the dots</p>
       <p>It's easy to think things just happen, but if you reflect on your journey every once in a while, you will know there are always dots to connect. This knowledge, of connecting one's own dots, gives you the lived experience of knowing everything prepares you for the next level. Once you know this, you also earn the responsibility to own every move you make or do not make.</p>
       <p>Some of the easy ways to reflect on your journey are to write end-of-year reviews and end-of-chapter reviews. These help you evaluate your input, effort, and growth. They also make you aware of what really prepares you for your next level and help you own and shape that.</p>
@@ -542,13 +542,13 @@ export const notes: Note[] = [
     title: "Direct-to-Consumer Ghanaian businesses I admire, and why young founders should think twice about social enterprises",
     category: "Entrepreneurship in Ghana" as NoteCategory,
     datePublished: "2026-01-19",
-    featuredImage: "/images/Articles%20backup%20picture/%2318/featured%20image.jpeg",
+    featuredImage: "/images/Articles%20backup%20picture/note-18/featured%20image.jpeg",
     content: `
     <p>Like many Ghanaians who watch entrepreneur shows such as Shark Tank, I've come to appreciate the level of entrepreneurial ambition displayed by the companies that pitch on these platforms. Most of these businesses are direct-to-consumer, run with conviction, built around clearly defined problems the founders personally experienced, and transformed into products that thousands, and in some cases millions, of people are willing to pay for.</p>
       <p>One story I often recall is Souper Cubes, a brilliantly simple solution for storing large batches of stews and soups. After appearing on Shark Tank, the company generated $938,000 in sales within 24 hours. That success made me curious, why aren't more businesses like this being built at scale in Ghana? Especially when, in other developing countries like India, locally produced and locally owned snacks and cosmetics have grown into massive businesses.</p>
       <p>In this note, I write about four direct-to-consumer Ghanaian businesses I admire, companies that feel closest to these Shark Tank-style success stories. I also try to diagnose a key cultural trap that I believe is quietly eating away at the ambition of many young Ghanaian entrepreneurs, a trap I once fell into myself: the &quot;social enterprise and not-for-profit&quot; trap.</p>
       <h3>Supply chain snapshot</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%201.jpeg" alt="inner 1" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>What Makes a Consumer Brand Direct-to-Consumer?</p>
       <p>Illustration of DTC Supply Chain. Image credit: Yaw Antwi Owusu.</p>
       <p>Before diving into the Ghanaian DTC businesses I admire, it's worth clarifying what makes a consumer brand DTC at its core.</p>
@@ -556,29 +556,29 @@ export const notes: Note[] = [
       <p>At its core, the DTC model gives new entrepreneurs, especially those building mission-led businesses, the power to launch and reach customers without breaking the bank, without relying on institutional retail infrastructure, and with the opportunity to own their brand narrative and customer relationship from day one.</p>
       <p>Now that we have a clearer understanding of how the DTC model operates, let's look at four Ghanaian businesses I admire that are using this approach, before examining why the social enterprise model continues to persist.</p>
       <h3>Miss Cookies</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%202.jpeg" alt="inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%202.jpeg" alt="inner 2" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>1. Miss Cookies</p>
       <p>Miss Cookies products: Image source: Miss Cookies.</p>
       <p>Miss Cookies is arguably Ghana's biggest homegrown spices brand. Launched in 2017 with a single product, the Miss Cookie Chicken Mix, the business began as a two-person operation producing an average of 25 jars per day. The founders describe that early phase as funny, frustrating, and full of determination to make cooking easier, quicker, and less stressful.</p>
       <p>Launching with a DTC approach meant Miss Cookies could serve customers directly from the very beginning. The company recalls that its first customer came through a phone call, a setup that allowed product feedback to flow straight back into the business and directly influence the next production batch. This tight feedback loop helped the brand grow its customer base quickly and intentionally.</p>
       <p>Nine years into the journey, Miss Cookies employs over 100 permanent staff, delivers nationwide, and works with a wide network of partners and global resellers. Today, the brand is well positioned to compete with multi-million-dollar FMCG companies. Every time I see their billboards in town, I'm reminded of what a mission-driven, customer-led Ghanaian business can look like, and why it's a model worth emulating for the next generation of founders.</p>
       <h3>Sankofa Snacks</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%203.jpeg" alt="inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%203.jpeg" alt="inner 3" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>2. Sankofa Snacks</p>
       <p>Before founding Sankofa Snacks, Jamie Saleeby had a long-standing interest in the food and beverage industry. He spent years researching and testing snack ideas before settling on a product that was both familiar and universal across cultures: plantain chips. His goal was simple, take a traditional Ghanaian street snack and reimagine it in a structured, scalable way.</p>
       <p>In 2017, Sankofa Snacks was born in Accra, Ghana, producing snacks designed to compete with any global brand on a shelf, from food safety standards to flavor variety and creativity. Sankofa Snacks is not a typical DTC brand; its primary distribution channels are third-party retailers and partners. However, the company still sells directly to consumers through its website, where customers can even subscribe to recurring snack deliveries.</p>
-      <p>In an interview in 2019, the founder described Sankofa Snacks' broader mission — what the company calls a Cultural Revolution, aimed at telling African and African-American stories through the creative arts.</p>
+      <p>In an interview in 2019, the founder described Sankofa Snacks' broader mission, what the company calls a Cultural Revolution, aimed at telling African and African-American stories through the creative arts.</p>
       <p>What I admire most about Sankofa Snacks is what they've achieved with a product as simple as plantain chips: selling across continents, offering a wide range of flavors, and operating at food safety standards many local producers once thought impossible.</p>
       <p>Today, Sankofa Snacks is distributed across major retail outlets in Ghana, including Melcom and cafés like Vida e, and also exports internationally through platforms like Amazon in the United States.</p>
       <h3>Love Ankara</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%204.jpeg" alt="inner 4" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%204.jpeg" alt="inner 4" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>3. Love Ankara</p>
       <p>In 2014, Emma Maame Efua Tandoh was a Content and Media Manager at Vlisco Netherlands B.V.'s Woodin, a company that produces and distributes fashion fabrics for West and Central African markets and African consumers in global metropolitan cities. One rainy morning on her way to work, she slipped and fell due to a poorly made pair of ballet flats. The accident left her in a knee cast for six months, a period she describes as deeply life-transforming.</p>
       <p>During her recovery, she began reflecting on a recurring problem many women face daily: why comfort and safety in footwear often come at the expense of style. That reflection gave birth to Love Ankara in 2017, built around a simple question, why do women have to choose between safety and fashion?</p>
       <p>The result was a uniquely crafted product that led with comfort and safety, rooted in an Afrocentric identity, and designed for the everyday practicality of working women.</p>
       <p>Since its launch, Love Ankara has sold over 4,000 pairs of shoes, primarily through digital platforms such as its Paystack Store and social media, a true example of a Ghanaian direct-to-consumer business. The brand has since expanded into additional footwear designs and fashion accessories, while also promoting sustainability by using off-cut and deadstock fabrics, as well as upcycled textiles sourced from local markets, seamstresses, and small-scale textile producers.</p>
       <h3>Yobbings Cards</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%205.jpeg" alt="inner 5" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%205.jpeg" alt="inner 5" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>4. Yobbings Cards</p>
       <p>Yobbings was founded in 2015 by poet and creative Ama Asante Diaka, popularly known as Poetra Asantewa, out of a deeply personal frustration: not being able to find a card that expressed love the way she actually felt or spoke. When she struggled to find a card that captured raw, honest affection, she decided to make one herself. That single act became the foundation of the Ghanaian greeting card and paper goods brand we now know as Yobbings.</p>
       <p>The cards speak in Twi, Pidgin, and informal English, saying the things people usually feel but rarely find printed on shelves. From intimacy and body positivity to humour that borders on taboo, Yobbings deliberately pushes private conversations into public spaces, challenging what is considered &quot;acceptable&quot; language in mainstream consumer products.</p>
@@ -600,7 +600,7 @@ export const notes: Note[] = [
       <p>DTC businesses don't offer that escape. They force founders to confront reality early: pricing, distribution, retention, margins, and customer satisfaction. There's nowhere to hide. If the product isn't good enough, people simply don't buy.</p>
       <p>That difficulty is precisely why DTC businesses matter. They build discipline, commercial thinking, and resilience, skills that compound over time and create enterprises that can last decades, not just funding cycles.</p>
       <h3>Sukupon days</h3>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/%2318/inner%206.jpeg" alt="inner 6" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-18/inner%206.jpeg" alt="inner 6" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
       <p>Yaw Antwi Owusu &amp; Sukupon team mates in Takoradi Technical University.</p>
       <p>I look back at the first social enterprise I founded when I was in the university and I ask myself why I didn't consider it as a commercial business. Yes, it would have been tough, but I also would have learned a ton of things that running a social enterprise simply couldn't teach me. Over the years, I've honed my commercial instincts, but I can only imagine what that journey would have looked like if I had stuck with a commercial business from my university days until now.</p>
       <p>If you know any university student or a young founder out there, share this note with them. While we need social enterprises to help balance demands that government isn't responding to, Ghana also has many viable business opportunities worth solving using direct-to-consumer models.</p>

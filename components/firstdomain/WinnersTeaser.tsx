@@ -1,35 +1,17 @@
-import Link from "next/link";
-import { desc, eq } from "drizzle-orm";
-import { db, winners } from "@/lib/firstdomain/db";
+import { Link } from "vessel-react";
 import { landingContent } from "@/lib/firstdomain/content/landing";
 
-export async function WinnersTeaser() {
-  const { previousRecipients } = landingContent;
-
-  let recentWinners: Array<{
+export function WinnersTeaser({
+  recentWinners,
+}: {
+  recentWinners: Array<{
     slug: string;
     projectName: string;
     founderName: string;
     domain: string;
-  }> = [];
-
-  if (db) {
-    try {
-      recentWinners = await db
-        .select({
-          slug: winners.slug,
-          projectName: winners.projectName,
-          founderName: winners.founderName,
-          domain: winners.domain,
-        })
-        .from(winners)
-        .where(eq(winners.published, true))
-        .orderBy(desc(winners.createdAt))
-        .limit(3);
-    } catch {
-      // DB not available yet
-    }
-  }
+  }>;
+}) {
+  const { previousRecipients } = landingContent;
 
   return (
     <section className="px-6 py-20 md:py-28">

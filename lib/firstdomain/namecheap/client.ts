@@ -1,3 +1,5 @@
+import "@/lib/load-env.server";
+
 const NAMECHEAP_API_URL = "https://api.namecheap.com/xml.response";
 const NAMECHEAP_SANDBOX_URL = "https://api.sandbox.namecheap.com/xml.response";
 

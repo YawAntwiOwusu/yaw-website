@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/lib/navigation";
 import {
   applicationFormSchema,
   type ApplicationFormData,
@@ -27,16 +27,18 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { submitApplicationAction } from "@/lib/firstdomain/actions/server-actions";
 import {
   getSelectedDomain,
+  setSelectedDomain,
   verifyDomainAvailable,
 } from "@/lib/firstdomain/application-draft";
 import { SelectedDomainBanner } from "@/components/firstdomain/SelectedDomainBanner";
+import { DomainChecker } from "@/components/firstdomain/DomainChecker";
 import { cn } from "@/lib/utils";
-import { Loader2 } from "lucide-react";
+import Loader2 from "lucide-react/icons/loader-2";
 
 const STEPS = ["Personal", "Founder", "Startup", "Builder Wall", "Review"];
+const REVIEW_STEP = STEPS.length - 1;
 
 interface ApplicationFormProps {
   applicationsOpen: boolean;
@@ -54,6 +56,7 @@ export function ApplicationForm({
   const [ready, setReady] = useState(false);
   const [domainVerified, setDomainVerified] = useState(false);
   const [verifyingDomain, setVerifyingDomain] = useState(false);
+  const verifiedDomainRef = useRef<string | null>(null);
 
   const form = useForm<ApplicationFormData>({
     resolver: zodResolver(applicationFormSchema),
@@ -98,15 +101,33 @@ export function ApplicationForm({
     if (draft.estimatedPrice) {
       form.setValue("estimatedPrice", draft.estimatedPrice);
     }
+    verifiedDomainRef.current = draft.domain.trim();
     setDomainVerified(true);
     setReady(true);
   }, [form, router]);
 
-  useEffect(() => {
-    if (step === STEPS.length - 1 && values.desiredDomain) {
-      setDomainVerified(true);
+  function applyVerifiedDomain(domain: string, estimatedPrice?: string) {
+    const trimmed = domain.trim();
+    form.setValue("desiredDomain", trimmed);
+    if (estimatedPrice) {
+      form.setValue("estimatedPrice", estimatedPrice);
     }
-  }, [step, values.desiredDomain]);
+    setSelectedDomain(trimmed, estimatedPrice);
+    verifiedDomainRef.current = trimmed;
+    setDomainVerified(true);
+    setError(null);
+  }
+
+  function handleDomainInputChange(value: string) {
+    form.setValue("desiredDomain", value);
+    const trimmed = value.trim();
+    setDomainVerified(
+      trimmed.length > 0 && trimmed === verifiedDomainRef.current
+    );
+    if (trimmed !== verifiedDomainRef.current) {
+      setError(null);
+    }
+  }
 
   if (!applicationsOpen) {
     return (
@@ -145,9 +166,13 @@ export function ApplicationForm({
 
     try {
       const available = await verifyDomainAvailable(domain);
-      setDomainVerified(available);
-      if (!available) {
-        setError("That domain is not available. Try another name or pick from search results.");
+      if (available) {
+        applyVerifiedDomain(domain, form.getValues("estimatedPrice") || undefined);
+      } else {
+        setDomainVerified(false);
+        setError(
+          "That domain is not available. Try another name or pick from search results."
+        );
       }
     } catch {
       setDomainVerified(false);
@@ -169,10 +194,23 @@ export function ApplicationForm({
     setSubmitting(true);
     setError(null);
 
-    const result = await submitApplicationAction(form.getValues());
+    const response = await fetch("/api/firstdomain/applications", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(form.getValues()),
+    });
+    const result = (await response.json()) as
+      | { success: true; applicationId: string }
+      | { success?: false; error?: string };
+
+    if (!response.ok && !("error" in result)) {
+      setError("Submission failed");
+      setSubmitting(false);
+      return;
+    }
 
     if (!result.success) {
-      setError(result.error);
+      setError(result.error || "Submission failed");
       setSubmitting(false);
       return;
     }
@@ -192,7 +230,11 @@ export function ApplicationForm({
 
   return (
     <div>
-      <SelectedDomainBanner />
+      <SelectedDomainBanner
+        domain={values.desiredDomain}
+        step={step}
+        reviewStepIndex={REVIEW_STEP}
+      />
 
       {cycleName && (
         <p className="mb-6 text-sm text-indigo-600">
@@ -438,45 +480,67 @@ export function ApplicationForm({
                 <p>
                   <strong>Launch Timeline:</strong> {values.launchTimeline}
                 </p>
+                <p>
+                  <strong>Domain:</strong>{" "}
+                  <span className="font-mono">
+                    {values.desiredDomain || "-"}
+                  </span>
+                </p>
               </div>
 
-              <div className="space-y-3 border-t border-slate-200 pt-4">
-                <Label htmlFor="desiredDomain">Domain *</Label>
-                <p className="text-sm text-slate-500">
-                  You can edit your domain before submitting. Verify availability
-                  after any change.
-                </p>
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <Input
-                    id="desiredDomain"
-                    className="font-mono"
-                    value={values.desiredDomain}
-                    onChange={(e) => {
-                      form.setValue("desiredDomain", e.target.value);
-                      setDomainVerified(false);
-                    }}
-                  />
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={handleVerifyDomain}
-                    disabled={verifyingDomain || !values.desiredDomain.trim()}
-                  >
-                    {verifyingDomain ? (
-                      <Loader2 className="h-4 w-4 animate-spin" />
-                    ) : (
-                      "Verify availability"
-                    )}
-                  </Button>
+              <div className="space-y-4 border-t border-slate-200 pt-4">
+                <div>
+                  <Label>Change domain</Label>
+                  <p className="mt-1 text-sm text-slate-500">
+                    Search for a new domain or edit your selection below. You
+                    must verify availability before submitting.
+                  </p>
                 </div>
+
+                <DomainChecker
+                  key={values.desiredDomain.split(".")[0] || "domain-search"}
+                  compact
+                  inputId="reviewProjectName"
+                  initialProjectName={values.desiredDomain.split(".")[0] ?? ""}
+                  selectedDomain={values.desiredDomain}
+                  selectLabel="Use this domain"
+                  onSelectDomain={(domain, price) =>
+                    applyVerifiedDomain(domain, price)
+                  }
+                />
+
+                <div className="space-y-3 border-t border-slate-100 pt-4">
+                  <Label htmlFor="desiredDomain">Or enter a domain directly</Label>
+                  <div className="flex flex-col gap-3 sm:flex-row">
+                    <Input
+                      id="desiredDomain"
+                      className="font-mono"
+                      value={values.desiredDomain}
+                      onChange={(e) => handleDomainInputChange(e.target.value)}
+                    />
+                    <Button
+                      type="button"
+                      variant="outline"
+                      onClick={handleVerifyDomain}
+                      disabled={verifyingDomain || !values.desiredDomain.trim()}
+                    >
+                      {verifyingDomain ? (
+                        <Loader2 className="h-4 w-4 animate-spin" />
+                      ) : (
+                        "Verify availability"
+                      )}
+                    </Button>
+                  </div>
+                </div>
+
                 {domainVerified && values.desiredDomain && (
                   <p className="text-sm text-emerald-600">
-                    Domain verified as available.
+                    {values.desiredDomain} is available.
                   </p>
                 )}
                 {!domainVerified && values.desiredDomain && (
                   <p className="text-sm text-amber-600">
-                    Verify your domain before submitting.
+                    Verify or select an available domain before submitting.
                   </p>
                 )}
               </div>

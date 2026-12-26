@@ -1,24 +1,22 @@
-import { NextResponse } from "next/server";
+import "@/lib/load-env.server";
 import { eq, and, gte, lte, isNotNull } from "drizzle-orm";
 import { requireDb, applications } from "@/lib/firstdomain/db";
 import {
   sendLaunchReminderEmail,
   sendLaunchFollowUpEmail,
 } from "@/lib/firstdomain/email/send";
+import { json } from "@/lib/http";
 
 export async function GET(request: Request) {
   const authHeader = request.headers.get("authorization");
   const cronSecret = process.env.CRON_SECRET;
 
   if (cronSecret && authHeader !== `Bearer ${cronSecret}`) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    return json({ error: "Unauthorized" }, 401);
   }
 
   if (!process.env.DATABASE_URL) {
-    return NextResponse.json(
-      { error: "DATABASE_URL is not configured" },
-      { status: 503 }
-    );
+    return json({ error: "DATABASE_URL is not configured" }, 503);
   }
 
   const db = requireDb();
@@ -84,7 +82,7 @@ export async function GET(request: Request) {
     );
   }
 
-  return NextResponse.json({
+  return json({
     reminders: launchReminders.length,
     followUps: launchFollowUps.length,
   });

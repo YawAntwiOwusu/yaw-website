@@ -1,9 +1,9 @@
 "use client";
 
 import { useTransition } from "react";
-import Link from "next/link";
+import { Link } from "vessel-react";
 import type { DomainRegistration, Application } from "@/lib/firstdomain/db/schema";
-import { registerDomainForApplication } from "@/lib/firstdomain/actions/admin-actions";
+import { registerDomainForApplication } from "@/lib/firstdomain/admin-api";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -21,6 +21,7 @@ export function DomainQueue({ registrations }: DomainQueueProps) {
   function handleRegister(applicationId: string) {
     startTransition(async () => {
       await registerDomainForApplication(applicationId);
+      window.location.reload();
     });
   }
 
@@ -39,7 +40,7 @@ export function DomainQueue({ registrations }: DomainQueueProps) {
               <div>
                 <CardTitle className="font-mono">{reg.domain}</CardTitle>
                 <p className="text-sm text-slate-500">
-                  {reg.application.fullName} — {reg.application.projectName}
+                  {reg.application.fullName}: {reg.application.projectName}
                 </p>
               </div>
               <span

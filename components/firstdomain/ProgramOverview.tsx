@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { Link } from "vessel-react";
+import ArrowRight from "lucide-react/icons/arrow-right";
 import { landingContent } from "@/lib/firstdomain/content/landing";
 
 export function ProgramOverview() {

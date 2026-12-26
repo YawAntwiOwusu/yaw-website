@@ -119,7 +119,7 @@ export const landingContent = {
         step: "02",
         title: "Applications are reviewed",
         description:
-          "I'm looking for founders who are executing—not just brainstorming.",
+          "I'm looking for founders who are executing, not just brainstorming.",
       },
       {
         step: "03",
@@ -210,7 +210,7 @@ export const landingContent = {
       "If this initiative helps even one great company launch sooner than it otherwise would have, it'll be worth every single domain registration.",
       "I'm looking forward to seeing what you're building.",
     ],
-    signature: "— Yaw Antwi Owusu",
+    signature: "Yaw Antwi Owusu",
   },
   applyCta: {
     title: "Ready to Launch?",

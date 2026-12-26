@@ -3,7 +3,7 @@
 import { useTransition } from "react";
 import type { ApplicationCycle } from "@/lib/firstdomain/db/schema";
 import type { CycleStatus } from "@/lib/firstdomain/types";
-import { updateCycleStatus } from "@/lib/firstdomain/actions/admin-actions";
+import { updateCycleStatus } from "@/lib/firstdomain/admin-api";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -33,6 +33,7 @@ export function CycleControls({ cycle }: CycleControlsProps) {
     if (!next) return;
     startTransition(async () => {
       await updateCycleStatus(cycle.id, next);
+      window.location.reload();
     });
   }
 
@@ -47,8 +48,8 @@ export function CycleControls({ cycle }: CycleControlsProps) {
             {STATUS_LABELS[cycle.status]}
           </span>
           <div className="text-sm text-slate-500">
-            Opens: {cycle.applicationsOpenAt.toLocaleDateString()} · Closes:{" "}
-            {cycle.applicationsCloseAt.toLocaleDateString()}
+            Opens: {new Date(cycle.applicationsOpenAt).toLocaleDateString()} · Closes:{" "}
+            {new Date(cycle.applicationsCloseAt).toLocaleDateString()}
           </div>
           {NEXT_STATUS[cycle.status] && (
             <Button size="sm" onClick={handleAdvance} disabled={pending}>

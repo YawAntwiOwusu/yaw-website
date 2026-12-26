@@ -1,7 +1,9 @@
 /** Canonical site origin for metadata, OG tags, and share URLs. */
-export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://yawantwiowusu.com"
-) as string;
+export const SITE_URL = "https://yawantwiowusu.com";
+
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png?v=2`;
+export const DEFAULT_OG_IMAGE_WIDTH = 1200;
+export const DEFAULT_OG_IMAGE_HEIGHT = 630;
 
 export const siteMetadataBase = new URL(`${SITE_URL}/`);
 

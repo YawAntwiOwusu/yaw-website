@@ -1,0 +1,10 @@
+{
+  "trailingSlash": "never",
+  "redirects": [
+    {
+      "source": "/notes/[slug]",
+      "destination": "/[slug]",
+      "permanent": true
+    }
+  ]
+}

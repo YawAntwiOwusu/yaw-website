@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { useCallback, useRef, useState } from "react";
 
-/** Filenames under public/images/ — captions = basename, lowercase. */
+/** Filenames under public/images/. Captions = basename, lowercase. */
 const POLAROID_FILES = [
   "Hosting a session at Ghana Digital and Innovation Week.jpg",
   "Interacting with participants of Cursor Hackathon KNUST.jpg",

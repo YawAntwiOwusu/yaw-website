@@ -2,7 +2,7 @@
 
 import { useTransition } from "react";
 import type { Winner } from "@/lib/firstdomain/db/schema";
-import { publishWinner, addWinnerUpdate } from "@/lib/firstdomain/actions/admin-actions";
+import { publishWinner, addWinnerUpdate } from "@/lib/firstdomain/admin-api";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
@@ -29,7 +29,7 @@ export function ContentManager({ winners }: ContentManagerProps) {
                 <CardHeader>
                   <CardTitle className="flex items-center justify-between">
                     <span>
-                      {winner.projectName} — {winner.founderName}
+                      {winner.projectName}: {winner.founderName}
                     </span>
                     <span
                       className={`text-xs font-normal ${
@@ -48,6 +48,7 @@ export function ContentManager({ winners }: ContentManagerProps) {
                           winner.id,
                           formData.get("story") as string
                         );
+                        window.location.reload();
                       });
                     }}
                     className="space-y-4"
@@ -88,6 +89,7 @@ export function ContentManager({ winners }: ContentManagerProps) {
                       formData.get("title") as string,
                       formData.get("body") as string
                     );
+                    window.location.reload();
                   });
                 }}
                 className="space-y-4"

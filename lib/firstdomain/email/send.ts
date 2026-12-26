@@ -1,14 +1,20 @@
+import "@/lib/load-env.server";
 import { Resend } from "resend";
 import { eq } from "drizzle-orm";
 import { requireDb, emailLogs } from "@/lib/firstdomain/db";
 import type { EmailTemplate } from "@/lib/firstdomain/types";
 
-const resend = process.env.RESEND_API_KEY
-  ? new Resend(process.env.RESEND_API_KEY)
-  : null;
+function getResend() {
+  return process.env.RESEND_API_KEY
+    ? new Resend(process.env.RESEND_API_KEY)
+    : null;
+}
 
-const FROM_EMAIL =
-  process.env.FIRSTDOMAIN_FROM_EMAIL || "First Domain <onboarding@resend.dev>";
+function getFromEmail() {
+  return (
+    process.env.FIRSTDOMAIN_FROM_EMAIL || "First Domain <onboarding@resend.dev>"
+  );
+}
 
 interface SendEmailOptions {
   to: string;
@@ -39,6 +45,7 @@ export async function sendEmail({
     return true;
   }
 
+  const resend = getResend();
   if (!resend) {
     console.log(`[Email] ${template} to ${to}: ${subject}`);
     await db.insert(emailLogs).values({
@@ -53,7 +60,7 @@ export async function sendEmail({
 
   try {
     await resend.emails.send({
-      from: FROM_EMAIL,
+      from: getFromEmail(),
       to,
       subject,
       html,
@@ -89,7 +96,7 @@ export function emailWrapper(content: string): string {
         </div>
         ${content}
         <p style="margin-top: 32px; font-size: 12px; color: #94a3b8;">
-          First Domain — Founder Discovery Platform
+          First Domain: Founder Discovery Platform
         </p>
       </body>
     </html>
@@ -104,7 +111,7 @@ export async function sendApplicationReceivedEmail(
 ) {
   return sendEmail({
     to,
-    subject: "Application received — First Domain",
+    subject: "Application received: First Domain",
     template: "application-received",
     applicationId,
     html: emailWrapper(`
@@ -124,7 +131,7 @@ export async function sendUnderReviewEmail(
 ) {
   return sendEmail({
     to,
-    subject: "Your application is under review — First Domain",
+    subject: "Your application is under review: First Domain",
     template: "application-under-review",
     applicationId,
     html: emailWrapper(`
@@ -144,7 +151,7 @@ export async function sendWinnerSelectedEmail(
 ) {
   return sendEmail({
     to,
-    subject: "Congratulations — You're this month's First Domain winner!",
+    subject: "Congratulations: You're this month's First Domain winner!",
     template: "winner-selected",
     applicationId,
     html: emailWrapper(`
@@ -184,12 +191,12 @@ export async function sendLaunchReminderEmail(
 ) {
   return sendEmail({
     to,
-    subject: "Launch reminder — 30 days to go",
+    subject: "Launch reminder: 30 days to go",
     template: "launch-reminder",
     applicationId,
     html: emailWrapper(`
       <h2 style="color: #0f172a;">Launch day is approaching, ${name}!</h2>
-      <p>Your planned launch date for <strong>${projectName}</strong> is ${launchDate} — about 30 days away.</p>
+      <p>Your planned launch date for <strong>${projectName}</strong> is ${launchDate}, about 30 days away.</p>
       <p>Make sure your domain, landing page, and product are ready to go.</p>
     `),
   });
@@ -209,7 +216,7 @@ export async function sendLaunchFollowUpEmail(
     html: emailWrapper(`
       <h2 style="color: #0f172a;">Hi ${name},</h2>
       <p>We hope your launch for <strong>${projectName}</strong> went well!</p>
-      <p>We'd love to hear about your progress. Reply to this email or share an update — we'd be happy to feature your launch story.</p>
+      <p>We'd love to hear about your progress. Reply to this email or share an update. We'd be happy to feature your launch story.</p>
     `),
   });
 }

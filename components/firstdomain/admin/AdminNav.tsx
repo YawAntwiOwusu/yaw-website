@@ -1,5 +1,7 @@
-import Link from "next/link";
-import { logoutAction } from "@/lib/firstdomain/auth/admin";
+"use client";
+
+import { Link } from "vessel-react";
+import { logoutAdmin } from "@/lib/firstdomain/admin-api";
 
 const adminLinks = [
   { href: "/firstdomain/admin", label: "Dashboard" },
@@ -39,14 +41,13 @@ export function AdminNav() {
           >
             View Site
           </Link>
-          <form action={logoutAction}>
-            <button
-              type="submit"
-              className="text-sm text-slate-500 hover:text-slate-700"
-            >
-              Sign out
-            </button>
-          </form>
+          <button
+            type="button"
+            onClick={() => void logoutAdmin()}
+            className="text-sm text-slate-500 hover:text-slate-700"
+          >
+            Sign out
+          </button>
         </div>
       </div>
     </header>

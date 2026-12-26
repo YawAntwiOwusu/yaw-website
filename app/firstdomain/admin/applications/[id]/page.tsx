@@ -1,57 +1,48 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
+import { Link, type LoadContext, type PageProps } from "vessel-react";
 import { eq } from "drizzle-orm";
 import { requireDb, applications } from "@/lib/firstdomain/db";
 import { ReviewWorkspace } from "@/components/firstdomain/admin/ReviewWorkspace";
+import SeoTags from "@/components/SeoTags";
+import { requireAdminPage } from "@/lib/firstdomain/auth/admin";
+import { notFound } from "@/lib/http";
+import { serializeForClient } from "@/lib/serialize";
 
-export const dynamic = "force-dynamic";
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
-  const db = requireDb();
-  const [app] = await db
-    .select({ projectName: applications.projectName })
-    .from(applications)
-    .where(eq(applications.id, id))
-    .limit(1);
-  return { title: app ? `Review: ${app.projectName}` : "Review" };
-}
-
-export default async function ApplicationReviewPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
+export async function load({ request, params }: LoadContext<"id">) {
+  await requireAdminPage(request);
   const db = requireDb();
 
   const [application] = await db
     .select()
     .from(applications)
-    .where(eq(applications.id, id))
+    .where(eq(applications.id, params.id))
     .limit(1);
 
   if (!application) notFound();
 
+  return { application: serializeForClient(application) };
+}
+
+export default function ApplicationReviewPage({ data }: PageProps<typeof load>) {
+  const { application } = data;
+
   return (
-    <div>
-      <Link
-        href="/firstdomain/admin/applications"
-        className="text-sm text-indigo-600 hover:text-indigo-700"
-      >
-        ← Back to Applications
-      </Link>
-      <h1 className="mt-4 text-2xl font-bold text-slate-900">
-        {application.projectName}
-      </h1>
-      <p className="text-slate-600">{application.fullName}</p>
-      <div className="mt-8">
-        <ReviewWorkspace application={application} />
+    <>
+      <SeoTags title={`Review: ${application.projectName} | First Domain`} />
+      <div>
+        <Link
+          href="/firstdomain/admin/applications"
+          className="text-sm text-indigo-600 hover:text-indigo-700"
+        >
+          ← Back to Applications
+        </Link>
+        <h1 className="mt-4 text-2xl font-bold text-slate-900">
+          {application.projectName}
+        </h1>
+        <p className="text-slate-600">{application.fullName}</p>
+        <div className="mt-8">
+          <ReviewWorkspace application={application} />
+        </div>
       </div>
-    </div>
+    </>
   );
 }

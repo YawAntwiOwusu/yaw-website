@@ -93,25 +93,25 @@ export default function NoteShareBar({ url, title, summary }: NoteShareBarProps)
   }, [title, summary, url]);
 
   const linkClass =
-    "flex w-full items-center gap-2 rounded-md px-3 py-2 text-left text-sm text-foreground transition-colors hover:bg-neutral-100 focus:outline-none focus-visible:bg-neutral-100";
+    "flex w-full items-center gap-2 px-3 py-2 text-left text-sm text-foreground transition-colors hover:bg-hover focus:outline-none focus-visible:bg-hover";
 
   return (
     <div className="relative shrink-0" ref={wrapRef}>
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="inline-flex h-9 w-9 shrink-0 items-center justify-center gap-2 rounded-full border border-neutral-200 text-sm font-medium text-muted transition-colors hover:border-neutral-300 hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-auto sm:px-3"
+        className="inline-flex h-8 shrink-0 items-center justify-center gap-2 border border-line px-2.5 font-mono text-[11px] uppercase tracking-[0.04em] text-subtle transition-colors hover:border-muted hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         aria-expanded={open}
         aria-haspopup="menu"
         aria-label="Share this note"
       >
         <ShareIcon className="shrink-0" />
-        <span className="hidden sm:inline">Share</span>
+        <span>Share</span>
       </button>
 
       {open && (
         <div
-          className="absolute right-0 top-full z-50 mt-1 min-w-[12.5rem] rounded-xl border border-neutral-200 bg-background py-1 shadow-lg"
+          className="absolute right-0 top-full z-50 mt-1 min-w-[12.5rem] border border-line bg-background py-1"
           role="menu"
           aria-label="Share options"
         >

@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import type { Application } from "@/lib/firstdomain/db/schema";
 import type { ApplicationStatus } from "@/lib/firstdomain/types";
-import { updateApplicationReview } from "@/lib/firstdomain/actions/admin-actions";
+import { updateApplicationReview } from "@/lib/firstdomain/admin-api";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
@@ -61,6 +61,7 @@ export function ReviewWorkspace({ application }: ReviewWorkspaceProps) {
         internalNotes,
         builderWallPublic,
       });
+      window.location.reload();
     });
   }
 

@@ -3,9 +3,9 @@ import typography from "@tailwindcss/typography";
 
 const config: Config = {
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
     extend: {
@@ -13,10 +13,14 @@ const config: Config = {
         background: "var(--background)",
         foreground: "var(--foreground)",
         muted: "var(--muted)",
+        subtle: "var(--subtle)",
+        line: "var(--line)",
+        hover: "var(--hover)",
         accent: "var(--accent)",
       },
       fontFamily: {
         sans: ["var(--font-google-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)"],
       },
       typography: {
         DEFAULT: {
@@ -24,7 +28,7 @@ const config: Config = {
             maxWidth: "none",
             color: "var(--foreground)",
             a: {
-              color: "var(--accent)",
+              color: "var(--foreground)",
             },
           },
         },
@@ -34,4 +38,3 @@ const config: Config = {
   plugins: [typography],
 };
 export default config;
-

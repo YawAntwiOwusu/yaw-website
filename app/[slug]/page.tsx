@@ -1,93 +1,15 @@
-import { Metadata } from "next";
-import { notFound } from "next/navigation";
+import type { LoadContext, PageProps } from "vessel-react";
 import { getNoteBySlug, formatDate, getAllNotes } from "@/lib/notes";
 import NoteArticleJsonLd from "@/components/NoteArticleJsonLd";
 import NoteTemplate from "@/components/NoteTemplate";
-import MinimalHeader from "@/components/MinimalHeader";
 import RelatedNotes from "@/components/RelatedNotes";
-import {
-  SITE_URL,
-  absoluteUrl,
-  noteMetaDescription,
-} from "@/lib/site";
-
-interface NotePageProps {
-  params: Promise<{ slug: string }>;
-}
+import PersonalShell from "@/components/PersonalShell";
+import SeoTags from "@/components/SeoTags";
+import { SITE_URL, absoluteUrl, noteMetaDescription } from "@/lib/site";
+import { notFound } from "@/lib/http";
 
 export function generateStaticParams() {
   return getAllNotes().map((note) => ({ slug: note.slug }));
-}
-
-export async function generateMetadata({
-  params,
-}: NotePageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const note = getNoteBySlug(slug);
-
-  if (!note) {
-    return {
-      title: "Note Not Found",
-    };
-  }
-
-  const url = `${SITE_URL}/${note.slug}`;
-  const featuredImageUrl = absoluteUrl(note.featuredImage);
-  const description = noteMetaDescription(note);
-  const authorName = note.author ?? "Yaw Antwi-Owusu";
-  const twitterHandle =
-    process.env.NEXT_PUBLIC_TWITTER_SITE ||
-    process.env.NEXT_PUBLIC_TWITTER_HANDLE;
-
-  return {
-    title: `${note.title} | Notes`,
-    description,
-    keywords: [
-      note.category,
-      "Ghana",
-      "Yaw Antwi Owusu",
-      "Yaw Antwi-Owusu",
-      "notes",
-      "essay",
-    ],
-    authors: [{ name: authorName, url: SITE_URL }],
-    creator: authorName,
-    publisher: "Yaw Antwi-Owusu",
-    robots: { index: true, follow: true },
-    openGraph: {
-      title: note.title,
-      description,
-      url,
-      siteName: "Yaw Antwi-Owusu",
-      images: [
-        {
-          url: featuredImageUrl,
-          width: 1200,
-          height: 630,
-          alt: note.title,
-        },
-      ],
-      locale: "en_US",
-      type: "article",
-      publishedTime: note.datePublished,
-      modifiedTime: note.datePublished,
-      authors: [authorName],
-      section: note.category,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: note.title,
-      description,
-      images: [featuredImageUrl],
-      ...(twitterHandle
-        ? { site: twitterHandle, creator: twitterHandle }
-        : {}),
-    },
-    alternates: {
-      canonical: url,
-    },
-    category: note.category,
-  };
 }
 
 function getReadTimeMinutes(html: string): number {
@@ -96,49 +18,63 @@ function getReadTimeMinutes(html: string): number {
   return Math.max(1, Math.ceil(words / 200));
 }
 
-export default async function NoteArticlePage({ params }: NotePageProps) {
-  const { slug } = await params;
-  const note = getNoteBySlug(slug);
+export function load({ params }: LoadContext<"slug">) {
+  const note = getNoteBySlug(params.slug);
+  if (!note) notFound();
 
-  if (!note) {
-    notFound();
-  }
+  const otherNotes = getAllNotes()
+    .filter((n) => n.slug !== note.slug)
+    .slice(0, 4);
 
-  const formattedDate = formatDate(note.datePublished);
-  const readTime = getReadTimeMinutes(note.content);
-  const otherNotes = getAllNotes().filter((n) => n.slug !== note.slug).slice(0, 4);
-  const shareUrl = `${SITE_URL}/${note.slug}`;
-  const shareSummary = noteMetaDescription(note);
-  const authorName = note.author ?? "Yaw Antwi-Owusu";
+  return {
+    note,
+    formattedDate: formatDate(note.datePublished),
+    readTime: getReadTimeMinutes(note.content),
+    otherNotes,
+    shareUrl: `${SITE_URL}/${note.slug}`,
+    shareSummary: noteMetaDescription(note),
+    featuredImageUrl: absoluteUrl(note.featuredImage),
+  };
+}
+
+export default function NoteArticlePage({ data }: PageProps<typeof load>) {
+  const { note } = data;
 
   return (
-    <main className="min-h-screen bg-background flex flex-col">
+    <>
+      <SeoTags
+        title={`${note.title} | Notes`}
+        description={data.shareSummary}
+        url={data.shareUrl}
+        image={data.featuredImageUrl}
+        type="article"
+        publishedTime={note.datePublished}
+        canonical={data.shareUrl}
+      />
       <NoteArticleJsonLd
         title={note.title}
-        description={shareSummary}
-        url={shareUrl}
+        description={data.shareSummary}
+        url={data.shareUrl}
         featuredImagePath={note.featuredImage}
         datePublished={note.datePublished}
-        authorName={authorName}
         category={note.category}
       />
-      <MinimalHeader />
-      <div className="flex-1 page-padding py-16 md:py-24">
+      <PersonalShell>
         <div className="page-container">
           <NoteTemplate
             title={note.title}
             category={note.category}
-            datePublished={formattedDate}
+            datePublished={data.formattedDate}
             content={note.content}
             featuredImage={note.featuredImage}
             author={note.author}
-            readTimeMinutes={readTime}
-            shareUrl={shareUrl}
-            shareSummary={shareSummary}
+            readTimeMinutes={data.readTime}
+            shareUrl={data.shareUrl}
+            shareSummary={data.shareSummary}
           />
-          {otherNotes.length > 0 && <RelatedNotes notes={otherNotes} />}
+          {data.otherNotes.length > 0 && <RelatedNotes notes={data.otherNotes} />}
         </div>
-      </div>
-    </main>
+      </PersonalShell>
+    </>
   );
 }

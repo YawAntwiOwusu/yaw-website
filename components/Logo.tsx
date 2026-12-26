@@ -1,5 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
+import Image from "@/components/SiteImage";
+import { Link } from "vessel-react";
 
 interface LogoProps {
   className?: string;
@@ -17,9 +17,9 @@ export default function Logo({ className = "" }: LogoProps) {
         alt="YAW"
         width={968}
         height={520}
-        className="block h-12 w-auto sm:h-14 md:h-16 lg:h-20"
+        className="block h-12 w-auto sm:h-14 md:h-16"
         priority
-        sizes="(max-width: 640px) 230px, (max-width: 1024px) 290px, 360px"
+        sizes="(max-width: 640px) 140px, 180px"
       />
     </Link>
   );

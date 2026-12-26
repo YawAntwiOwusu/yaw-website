@@ -1,9 +1,6 @@
-import Link from "next/link";
-import Image from "next/image";
-import { formatDate } from "@/lib/notes";
+import { Link } from "vessel-react";
 import type { Note } from "@/types/note";
-
-const DEFAULT_AUTHOR = "Yaw Antwi-Owusu";
+import SiteImage from "@/components/SiteImage";
 
 interface RelatedNotesProps {
   notes: Note[];
@@ -13,40 +10,38 @@ export default function RelatedNotes({ notes }: RelatedNotesProps) {
   if (notes.length === 0) return null;
 
   return (
-    <section className="mt-20 pt-16 border-t border-neutral-200" aria-labelledby="read-more-heading">
-      <h2 id="read-more-heading" className="text-sm font-medium text-muted uppercase tracking-wide mb-8">
-        Read more
+    <section className="mt-14 border-t border-line pt-8" aria-labelledby="read-more-heading">
+      <h2
+        id="read-more-heading"
+        className="mb-4 font-mono text-[11px] uppercase tracking-[0.04em] text-subtle"
+      >
+        More notes
       </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <ul className="m-0 grid list-none grid-cols-2 gap-4 p-0">
         {notes.map((note) => (
-          <Link
-            key={note.slug}
-            href={`/${note.slug}`}
-            className="group block"
-          >
-            <div className="aspect-video relative rounded-lg overflow-hidden bg-neutral-100 mb-3">
-              <Image
-                src={note.featuredImage}
-                alt=""
-                fill
-                className="object-cover group-hover:opacity-95 transition-opacity"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-              />
-            </div>
-            <h3 className="font-bold text-foreground text-base line-clamp-2 group-hover:text-neutral-600 mb-1">
-              {note.title}
-            </h3>
-            {note.excerpt && (
-              <p className="text-muted text-sm leading-relaxed line-clamp-2 mb-2">
-                {note.excerpt}
-              </p>
-            )}
-            <p className="text-muted text-xs leading-normal">
-              By {note.author ?? DEFAULT_AUTHOR} — {formatDate(note.datePublished)}
-            </p>
-          </Link>
+          <li key={note.slug}>
+            <Link
+              href={`/${note.slug}`}
+              className="block text-inherit no-underline hover:opacity-80"
+            >
+              <span className="relative block aspect-video overflow-hidden rounded-xl bg-hover">
+                <SiteImage
+                  src={note.featuredImage}
+                  alt=""
+                  fill
+                  className="object-cover"
+                />
+              </span>
+              <span className="mt-2 block text-sm font-medium leading-[1.45] text-foreground">
+                {note.title}
+              </span>
+              <span className="mt-1 block font-mono text-[11px] uppercase tracking-[0.04em] text-subtle">
+                {note.category}
+              </span>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }

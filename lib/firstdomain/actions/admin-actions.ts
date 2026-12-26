@@ -1,7 +1,4 @@
-"use server";
-
 import { eq } from "drizzle-orm";
-import { revalidatePath } from "next/cache";
 import {
   requireDb,
   applications,
@@ -44,6 +41,7 @@ function computeOverallScore(scores: {
 }
 
 export async function updateApplicationReview(
+  request: Request,
   applicationId: string,
   data: {
     status: ApplicationStatus;
@@ -56,7 +54,7 @@ export async function updateApplicationReview(
     builderWallPublic?: boolean;
   }
 ) {
-  await requireAdmin();
+  await requireAdmin(request);
   const db = requireDb();
 
   const [existing] = await db
@@ -137,13 +135,14 @@ export async function updateApplicationReview(
     }
   }
 
-  revalidatePath("/firstdomain/admin/applications");
-  revalidatePath(`/firstdomain/admin/applications/${applicationId}`);
   return { success: true };
 }
 
-export async function registerDomainForApplication(applicationId: string) {
-  await requireAdmin();
+export async function registerDomainForApplication(
+  request: Request,
+  applicationId: string
+) {
+  await requireAdmin(request);
   const db = requireDb();
 
   const [registration] = await db
@@ -192,12 +191,15 @@ export async function registerDomainForApplication(applicationId: string) {
       .where(eq(domainRegistrations.id, registration.id));
   }
 
-  revalidatePath("/firstdomain/admin/domains");
   return result;
 }
 
-export async function updateCycleStatus(cycleId: string, status: CycleStatus) {
-  await requireAdmin();
+export async function updateCycleStatus(
+  request: Request,
+  cycleId: string,
+  status: CycleStatus
+) {
+  await requireAdmin(request);
   const db = requireDb();
 
   await db
@@ -205,12 +207,15 @@ export async function updateCycleStatus(cycleId: string, status: CycleStatus) {
     .set({ status, updatedAt: new Date() })
     .where(eq(applicationCycles.id, cycleId));
 
-  revalidatePath("/firstdomain/admin");
   return { success: true };
 }
 
-export async function publishWinner(winnerId: string, story: string) {
-  await requireAdmin();
+export async function publishWinner(
+  request: Request,
+  winnerId: string,
+  story: string
+) {
+  await requireAdmin(request);
   const db = requireDb();
 
   await db
@@ -218,16 +223,16 @@ export async function publishWinner(winnerId: string, story: string) {
     .set({ published: true, story, updatedAt: new Date() })
     .where(eq(winners.id, winnerId));
 
-  revalidatePath("/firstdomain/winners");
   return { success: true };
 }
 
 export async function addWinnerUpdate(
+  request: Request,
   winnerId: string,
   title: string,
   body: string
 ) {
-  await requireAdmin();
+  await requireAdmin(request);
   const db = requireDb();
 
   await db.insert(winnerUpdates).values({
@@ -236,12 +241,11 @@ export async function addWinnerUpdate(
     body,
   });
 
-  revalidatePath("/firstdomain/admin/content");
   return { success: true };
 }
 
-export async function exportFoundersCsv(): Promise<string> {
-  await requireAdmin();
+export async function exportFoundersCsv(request: Request): Promise<string> {
+  await requireAdmin(request);
   const db = requireDb();
 
   const allFounders = await db.select().from(founders);

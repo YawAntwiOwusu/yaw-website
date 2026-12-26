@@ -1,5 +1,5 @@
-import { NextResponse } from "next/server";
 import { submitApplication } from "@/lib/firstdomain/actions/submit-application";
+import { json } from "@/lib/http";
 
 export async function POST(request: Request) {
   try {
@@ -7,16 +7,16 @@ export async function POST(request: Request) {
     const result = await submitApplication(body);
 
     if (!result.success) {
-      return NextResponse.json({ error: result.error }, { status: 400 });
+      return json({ error: result.error }, 400);
     }
 
-    return NextResponse.json({
+    return json({
       success: true,
       applicationId: result.applicationId,
     });
   } catch (error) {
     const message =
       error instanceof Error ? error.message : "Submission failed";
-    return NextResponse.json({ error: message }, { status: 500 });
+    return json({ error: message }, 500);
   }
 }

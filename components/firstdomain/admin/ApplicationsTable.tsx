@@ -1,7 +1,7 @@
 "use client";
 
-import { useRouter, useSearchParams } from "next/navigation";
-import Link from "next/link";
+import { useRouter, useSearchParams } from "@/lib/navigation";
+import { Link } from "vessel-react";
 import type { Application } from "@/lib/firstdomain/db/schema";
 import { Input } from "@/components/ui/input";
 import {
@@ -183,10 +183,10 @@ export function ApplicationsTable({
                     </span>
                   </td>
                   <td className="px-4 py-3">
-                    {app.overallScore ?? "—"}
+                    {app.overallScore ?? "-"}
                   </td>
                   <td className="px-4 py-3 text-slate-500">
-                    {app.createdAt.toLocaleDateString()}
+                    {new Date(app.createdAt).toLocaleDateString()}
                   </td>
                 </tr>
               ))

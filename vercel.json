@@ -1,8 +1,0 @@
-{
-  "crons": [
-    {
-      "path": "/api/firstdomain/cron/launch-reminders",
-      "schedule": "0 9 * * *"
-    }
-  ]
-}

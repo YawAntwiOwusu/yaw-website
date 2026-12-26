@@ -2,7 +2,7 @@
 
 import { useTransition } from "react";
 import type { Founder } from "@/lib/firstdomain/db/schema";
-import { exportFoundersCsv } from "@/lib/firstdomain/actions/admin-actions";
+import { exportFoundersCsv } from "@/lib/firstdomain/admin-api";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -71,10 +71,10 @@ export function FoundersTable({ founders }: FoundersTableProps) {
                 <tr key={founder.id} className="hover:bg-slate-50">
                   <td className="px-4 py-3 font-medium">{founder.name}</td>
                   <td className="px-4 py-3">{founder.startup}</td>
-                  <td className="px-4 py-3">{founder.industry || "—"}</td>
-                  <td className="px-4 py-3">{founder.country || "—"}</td>
+                  <td className="px-4 py-3">{founder.industry || "-"}</td>
+                  <td className="px-4 py-3">{founder.country || "-"}</td>
                   <td className="px-4 py-3 font-mono text-xs">
-                    {founder.domain || "—"}
+                    {founder.domain || "-"}
                   </td>
                   <td className="px-4 py-3">
                     {founder.alumniStatus ? (
@@ -82,7 +82,7 @@ export function FoundersTable({ founders }: FoundersTableProps) {
                         Alumni
                       </span>
                     ) : (
-                      "—"
+                      "-"
                     )}
                   </td>
                 </tr>
