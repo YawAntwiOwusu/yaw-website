@@ -607,6 +607,32 @@ export const notes: Note[] = [
       <p>And as a young person, your first bet on entrepreneurship can be more than just a social enterprise.</p>`,
     excerpt: "Like many Ghanaians who watch entrepreneur shows such as Shark Tank, I've come to appreciate the level of entrepreneurial ambition displayed by the companies that pitch on these platforms. Most of these businesses are…",
   },
+  {
+    slug: "building-infrastructure-for-africas-print-economy",
+    title: "Building infrastructure for Africa's print economy",
+    category: "Product Musings" as NoteCategory,
+    datePublished: "2026-12-26",
+    featuredImage:
+      "/images/Articles%20backup%20picture/note-19/print-economy-stakeholders.png",
+    content: `
+    <p>Most people look at <a href="https://www.printmote.com">Printmote</a> and think we're a printing company in Accra.</p>
+      <p>I get why. If you order merch, packaging, event tags, or flyers from us, that's what it looks like on the outside. You send a brief, we quote it, we produce it, we deliver.</p>
+      <p>We crossed GHS 100k in revenue before our first anniversary doing that. Over 57,000 print surfaces across 30+ formats. Teams like <a href="https://www.printmote.com/customers/amazon">Amazon</a>, <a href="https://www.printmote.com/customers/ghana-food-movement">Ghana Food Movement</a>, <a href="https://www.printmote.com/customers/moolre-startup-cup">Moolre</a>, and <a href="https://www.printmote.com/customers/exodtech">Exodtech</a> have trusted us with real jobs.</p>
+      <p>But a printing company was never the end game.</p>
+      <p>Printmote sits under Mote Technologies, and we exist to build the infrastructure layer for Africa's print economy.</p>
+      <p>Print is massive across the continent, and almost none of it runs on real software. Every time a business needs something printed, it's the same story. Back-and-forth on WhatsApp. Guesswork pricing. Missed deadlines. Quality you only discover when the boxes show up.</p>
+      <p>And on the press side, it's just as messy. Most print shops are running real volume on notebooks, spreadsheets, and memory. Generic ERPs don't work for print because print isn't a normal SKU business. Every job is a mix of material, size, run count, finishing, and machine capacity. Quoting alone is a bottleneck.</p>
+      <p>In the US, platforms like SwagUp make print feel invisible. You click, you pay, it shows up. That only works because there's a mature stack running the presses underneath. Africa doesn't have that stack yet.</p>
+      <p>So we're building it in layers, from the ground up instead of guessing from a slide deck.</p>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-19/print-economy-pyramid.png" alt="The Print Economy Pyramid: Printmote commercial engine base, Pressmote print operating system middle, and Supply &amp; Capital top" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><strong>Layer 1 is <a href="https://www.printmote.com">Printmote</a>.</strong> Our live commercial engine. Running real orders every day forces us to feel every bottleneck firsthand: quoting, production coordination, vendor reliability, delivery, margins. You can't build real infrastructure for an industry you don't operate in.</p>
+      <p><strong>Layer 2 is <a href="https://pressmote.com">Pressmote</a>.</strong> The operating system for growing print businesses. Not just a chat tool on the front end, because the chat isn't the hard part. The hard part is everything that happens after the customer says yes: pricing accurately, managing production, coordinating partners, tracking payments, and getting the job out the door when promised.</p>
+      <p><strong>Layer 3 is supply and capital.</strong> Once presses run on the same operating system and demand is visible, you can fix the two biggest things holding good print shops back: access to materials at better terms, and working capital to take on bigger jobs without choking on cash flow.</p>
+      <p>We're still early. Most days right now are still very operational. Fixing turnaround times, tightening margins, getting deliveries faster, building the next version of our tools.</p>
+      <p>Nothing glamorous about it. Just laying the pipes, one layer at a time.</p>`,
+    excerpt:
+      "Most people look at Printmote and think we're a printing company in Accra. I get why. If you order merch, packaging, event tags, or flyers from us, that's what it looks like on the outside. You send a brief, we quote it,…",
+  },
 ];
 
 export function getNoteBySlug(slug: string): Note | undefined {
