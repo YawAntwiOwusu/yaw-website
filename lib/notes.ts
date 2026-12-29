@@ -697,7 +697,14 @@ export const notes: Note[] = [
       <p>We started the community as Cursor Ghana, then became SpaceXAI Ghana, and we're now Build Ghana Community, part of the SpaceXSI community. The new name reflects our work across the country. We'll take our events to more cities and university campuses across Ghana, and we'll keep running hands-on events where builders and creators can learn, work together and share what they make.</p>
       <p>Thank you to our campus partners, CSS KNUST and CSITSA at the University of Cape Coast; to Khaya AI, Aeero.ai and Amalitech for supporting the KNUST hackathon; to Kukun, Accra Innovation Center, the Google AI Community Center and One Corner Garden for hosting; and to Seevcash and Twellium for joining Creators Day as partners. Thank you also to Fido and the University of Ghana for welcoming the Cursor team, to the SpaceXSI community team for their support, and to all the mentors, judges, volunteers, speakers and everyone who came.</p>
       <p>A special thanks to our speakers: Yash from the Cursor team, Rachel from Author Digital Labs, Blossom, who moderated, and Derrick Tsorme, who spoke at our online session.</p>
-      <p>The full Build Ghana Community 2026 impact report is available.</p>`,
+      <p>The full Build Ghana Community 2026 impact report is available.</p>
+      <section class="note-impact-report not-prose" aria-labelledby="note-impact-report-heading">
+      <h2 id="note-impact-report-heading">Build Ghana Community 2026 impact report</h2>
+      <div class="note-pdf-embed max-md:hidden">
+      <iframe src="/reports/build-ghana-community-2026-impact-report.pdf" title="Build Ghana Community 2026 impact report" class="note-pdf-frame"></iframe>
+      </div>
+      <p class="note-pdf-download-wrap"><a href="/reports/build-ghana-community-2026-impact-report.pdf" download="build-ghana-community-2026-impact-report.pdf" class="note-pdf-download">Download the PDF</a></p>
+      </section>`,
     excerpt:
       "I ran seven in-person events with Build Ghana Community in 2026, across Accra, Kumasi and Cape Coast. Here's who helped, what we built and who came.",
   },
