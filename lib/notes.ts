@@ -675,8 +675,8 @@ export const notes: Note[] = [
       <p>333 of the 440 registrants, or 76%, were at their first hackathon. Most people heard about it through word of mouth. 25 teams submitted projects for judging.</p>
       <p>LexGH came first. It's an AI platform that helps entrepreneurs start and run a business in Ghana. Kasa AI came second with a voice assistant for blind and visually impaired phone users, and Flood Guard came third with a flood preparedness platform. More than 70 students joined the Cursor UCC Campus Community after the hackathon.</p>
       <h2>Cursor team visit and Cursor Meetup Accra</h2>
-      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/05-cursor-team-visit-and-meetup-accra.jpg" alt="Yash (Cursor team) speaking at Fido during the Cursor team visit in Accra" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
-      <p><em>Yash (Cursor team) | 12–13 August 2026, Accra</em></p>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/05-cursor-team-visit-and-meetup-accra.jpg" alt="Group photo of Yash (Cursor team) with the community at Fido" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>Yash (Cursor team) with the community at Fido</em></p>
       <p>Yash and members of the Cursor team spent two days in Accra in August. They visited Fido's engineering team to hear how they build products and collect feedback on Cursor. Then they met student builders at the University of Ghana, who showed them how Cursor had become part of their development workflow.</p>
       <p>The second day was a meetup at the Google AI Community Center. We had building sessions, demos, a Q&amp;A and a fireside chat with Yash, plus a talk by Rachel from Author Digital Labs. More than 150 people attended over the two days.</p>
       <h2>Grok Bot Accra Builders Night</h2>
