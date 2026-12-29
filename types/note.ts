@@ -6,7 +6,8 @@ export type NoteCategory =
   | "Career"
   | "Thoughts"
   | "Product Musings"
-  | "Entrepreneurship in Ghana";
+  | "Entrepreneurship in Ghana"
+  | "Community";
 
 export interface Note {
   slug: string;

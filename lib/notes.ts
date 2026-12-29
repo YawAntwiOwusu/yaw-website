@@ -636,7 +636,7 @@ export const notes: Note[] = [
   {
     slug: "build-ghana-community-2026",
     title: "Build Ghana Community in 2026",
-    category: "Entrepreneurship in Ghana" as NoteCategory,
+    category: "Community" as NoteCategory,
     datePublished: "2026-12-29",
     featuredImage:
       "/images/Articles%20backup%20picture/note-20/cover-grok-bot-builders-night.jpg",
