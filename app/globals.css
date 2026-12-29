@@ -73,6 +73,66 @@ body {
     margin-top: 0;
   }
 
+  .note-content h2 {
+    margin-top: 2.75rem;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+
+  .note-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .note-table {
+    color: var(--foreground);
+  }
+
+  .note-table th {
+    padding: 0.625rem 0.75rem;
+    font-weight: 600;
+    text-align: left;
+    vertical-align: bottom;
+    border-bottom: 2px solid #111111;
+    background: #ffffff;
+  }
+
+  .note-table td {
+    padding: 0.625rem 0.75rem;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .note-table tbody tr:last-child td {
+    border-bottom: 2px solid #111111;
+    font-weight: 600;
+  }
+
+  .note-table-wrap {
+    border: 1px solid #111111;
+    background: #ffffff;
+  }
+
+  .note-table-wrap .note-table {
+    margin: 0;
+  }
+
+  .note-table-wrap .note-table th:first-child,
+  .note-table-wrap .note-table td:first-child {
+    padding-left: 1rem;
+  }
+
+  .note-table-wrap .note-table th:last-child,
+  .note-table-wrap .note-table td:last-child {
+    padding-right: 1rem;
+  }
+
+  .note-table tbody tr:hover td {
+    background: #fff7ed;
+  }
+
   /* Extra gap where the Google Doc had 2+ blank lines (section breaks). */
   .note-content p.note-doc-section-gap {
     margin: 1rem 0 1.25rem;

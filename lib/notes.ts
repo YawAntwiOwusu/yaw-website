@@ -633,6 +633,74 @@ export const notes: Note[] = [
     excerpt:
       "Most people look at Printmote and think we're a printing company in Accra. I get why. If you order merch, packaging, event tags, or flyers from us, that's what it looks like on the outside. You send a brief, we quote it,…",
   },
+  {
+    slug: "build-ghana-community-2026",
+    title: "Build Ghana Community in 2026",
+    category: "Entrepreneurship in Ghana" as NoteCategory,
+    datePublished: "2026-12-29",
+    featuredImage:
+      "/images/Articles%20backup%20picture/note-20/cover-grok-bot-builders-night.jpg",
+    content: `
+      <p>I run Build Ghana Community, part of the SpaceXSI community. In 2026 we held seven in-person events in Accra, Kumasi and Cape Coast. We started with a hackathon at KNUST in March and finished with a day for creators in November.</p>
+      <p>We had 2,489 registrations and about 912 attendees across those events. People built things for local problems, from flooding and healthcare to personal safety and starting a business. Here's how the year went.</p>
+      <h2>2026 in numbers</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/numbers.png" alt="2026 in numbers: 2,489 registrations, 912 attendees, 57 projects, 7 in-person events in 3 cities, 333 UCC registrants at their first hackathon, and 120 feedback responses" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <h2>Partners</h2>
+      <p>Campus organisations, companies and venues helped us run the events, host participants and provide prizes.</p>
+      <div class="note-table-wrap not-prose my-8 overflow-x-auto"><table class="note-table w-full min-w-[32rem] border-collapse text-[0.9375rem] leading-snug"><thead><tr><th scope="col">Organisation</th><th scope="col">Role</th></tr></thead><tbody><tr><td>CSS KNUST</td><td>Collaborated on the KNUST hackathon</td></tr><tr><td>CSITSA, University of Cape Coast</td><td>Host partner for the UCC hackathon; helped mobilise students and run the event</td></tr><tr><td>Khaya AI and Aeero.ai</td><td>Supported KNUST and provided cash prizes</td></tr><tr><td>Amalitech</td><td>Supported KNUST and provided partner gifts</td></tr><tr><td>Kukun</td><td>Hosted Café Cursor Accra</td></tr><tr><td>Accra Innovation Center</td><td>Hosted Build Night and Grok Bot Builders Night</td></tr><tr><td>Google AI Community Center</td><td>Hosted Cursor Meetup Accra</td></tr><tr><td>One Corner Garden</td><td>Hosted Creators Day</td></tr><tr><td>Seevcash and Twellium</td><td>Attended Creators Day as partners</td></tr><tr><td>Fido and University of Ghana</td><td>Welcomed the Cursor team during its visit</td></tr></tbody></table></div>
+      <h2>Programme at a glance</h2>
+      <div class="note-table-wrap not-prose my-8 overflow-x-auto"><table class="note-table w-full min-w-[32rem] border-collapse text-[0.9375rem] leading-snug"><thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">City</th><th scope="col">Registered</th><th scope="col">Attended</th></tr></thead><tbody><tr><td>28 Mar</td><td>Cursor Hackathon KNUST</td><td>Kumasi</td><td>190</td><td>121</td></tr><tr><td>18 Apr</td><td>Café Cursor Accra</td><td>Accra</td><td>373</td><td>124</td></tr><tr><td>30 May</td><td>Cursor Build Night Accra</td><td>Accra</td><td>344</td><td>93</td></tr><tr><td>26–27 Jun</td><td>Cursor Hackathon UCC</td><td>Cape Coast</td><td>440</td><td>224</td></tr><tr><td>12–13 Aug</td><td>Cursor team visit and Cursor Meetup Accra</td><td>Accra</td><td>418</td><td>150+</td></tr><tr><td>17 Oct</td><td>Grok Bot Accra Builders Night</td><td>Accra</td><td>515</td><td>Close to 150</td></tr><tr><td>19 Nov</td><td>Grok Bot Accra Creators Day</td><td>Accra</td><td>209</td><td>50+</td></tr><tr><td>Total</td><td>7 events</td><td>3 cities</td><td>2,489</td><td>About 912</td></tr></tbody></table></div>
+      <p><em>Figures are the higher of the Luma record and the event report. Counts are per event.</em></p>
+      <h2>Cursor Hackathon KNUST</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/01-cursor-hackathon-knust.jpg" alt="Teams building at KNUST" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>28 March 2026, Kumasi</em></p>
+      <p>We started the year at KNUST in Kumasi, working with CSS KNUST. It was the first Cursor hackathon in Ghana. 190 people registered, another 42 joined the waitlist, and 121 came.</p>
+      <p>We had 32 teams of 3–5 people, mixing technical and non-technical skills. Every team submitted a completed project. They worked on tools for smallholder farmers, sharing patient records between health facilities, monitoring government projects and checking for fraud before mobile money transactions.</p>
+      <p>The winners got hundreds of dollars in Cursor credits, gifts from Amalitech, and cash prizes from Aeero and Khaya AI. After the event, five other universities asked about hosting similar hackathons.</p>
+      <h2>Café Cursor Accra</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/02-cafe-cursor-accra.jpg" alt="Developers, designers and builders co-working at Kukun" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>18 April 2026, Kukun, Osu, Accra</em></p>
+      <p>Café Cursor was a co-working day at Kukun. Developers, designers and builders worked on their own projects in the morning, then networked and did demos in the afternoon. We had 373 registrations and 124 people attended.</p>
+      <p>One attendee travelled about six hours from Kumasi to be there. Participants made and shared at least four videos from the day, and about 56% of attendees joined our WhatsApp community.</p>
+      <h2>Cursor Build Night Accra</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/03-cursor-build-night-accra.jpg" alt="Audience at Cursor Build Night Accra" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>30 May 2026, Accra Innovation Center, Accra</em></p>
+      <p>The theme for Build Night was “Ideas are common, shipping is rare.” It rained heavily that day, but people kept arriving. 93 of the 344 people who registered came, and 88% of registrants were at their first Build Night.</p>
+      <p>We split the venue at Accra Innovation Center into a Build Zone, a Presentation Room where mentors shared advice on building with AI, and a Collaboration Space. Ten products were demoed.</p>
+      <p>A few of the projects we recognised were WebScanner, which scans websites for security and quality issues; GroundTruth, a community platform for real-time updates on floods and traffic; and YouSafe, an anonymous emergency safety platform. More than 60 attendees joined WhatsApp afterwards.</p>
+      <h2>Cursor Hackathon UCC</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/04-cursor-hackathon-ucc.jpg" alt="Students in the hall at the overnight hackathon at UCC" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>26–27 June 2026, University of Cape Coast, Cape Coast</em></p>
+      <p>In June we took the same approach to the University of Cape Coast, working with CSITSA, the Computer Science and Information Technology Students Association. We ran an overnight hackathon. 224 students checked in, the largest attendance of any of our events this year.</p>
+      <p>333 of the 440 registrants, or 76%, were at their first hackathon. Most people heard about it through word of mouth. 25 teams submitted projects for judging.</p>
+      <p>LexGH came first. It's an AI platform that helps entrepreneurs start and run a business in Ghana. Kasa AI came second with a voice assistant for blind and visually impaired phone users, and Flood Guard came third with a flood preparedness platform. More than 70 students joined the Cursor UCC Campus Community after the hackathon.</p>
+      <h2>Cursor team visit and Cursor Meetup Accra</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/05-cursor-team-visit-and-meetup-accra.jpg" alt="Yash (Cursor team) speaking at Fido during the Cursor team visit in Accra" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>Yash (Cursor team) | 12–13 August 2026, Accra</em></p>
+      <p>Yash and members of the Cursor team spent two days in Accra in August. They visited Fido's engineering team to hear how they build products and collect feedback on Cursor. Then they met student builders at the University of Ghana, who showed them how Cursor had become part of their development workflow.</p>
+      <p>The second day was a meetup at the Google AI Community Center. We had building sessions, demos, a Q&amp;A and a fireside chat with Yash, plus a talk by Rachel from Author Digital Labs. More than 150 people attended over the two days.</p>
+      <h2>Grok Bot Accra Builders Night</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/06-grok-bot-accra-builders-night.jpg" alt="Audience at Grok Bot Accra Builders Night" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>17 October 2026, Accra Innovation Center, Accra</em></p>
+      <p>Builders Night was the first Grok Bot event in Ghana and had our highest number of registrations, 515. Close to 150 people came to Accra Innovation Center. More non-technical people joined than at our previous events.</p>
+      <p>66% of registrants were at their first build night, and 59% were new to Grok Bot or beginners. In one afternoon, participants went from a first introduction to working setups. Five builders demoed afterwards, including a client flyer, a team of Grok Bots set up to test an app, a birthday reminder app called Bevy and an order-taking app.</p>
+      <blockquote><p>“Fun and exciting… meeting new and friendly Dev.”</p><p>— A Builders Night attendee</p></blockquote>
+      <p>58% of registrants were invited by someone, and about 50 attendees joined WhatsApp after the event.</p>
+      <h2>Grok Bot Accra Creators Day</h2>
+      <figure class="my-8 not-prose"><img src="/images/Articles%20backup%20picture/note-20/07-grok-bot-accra-creators-day.jpg" alt="Group photo of Creators Day participants at One Corner Garden" class="w-full rounded-xl object-contain max-h-[min(70vh,720px)] bg-neutral-50" loading="lazy" decoding="async" /></figure>
+      <p><em>19 November 2026, One Corner Garden, Accra</em></p>
+      <p>Creators Day at One Corner Garden was for content creators, visual creatives, media people and marketers. 209 people registered and more than 50 came. 141 of the guests had never been to one of our events.</p>
+      <p>Mentors covered four tracks: content creation, creative work, media and marketing. All four tracks demoed their work, including an explainer video made entirely with Grok Bot. 93% of guests already used AI in their work, while 62% were new to Grok Bot or beginners.</p>
+      <blockquote><p>“The event was great and I did learnt a lot about how Grok Bot can help me to be more productive.”</p><p>— A Creators Day attendee</p></blockquote>
+      <p>The most common question guests asked when registering was what would happen after the event. They asked for follow-up working sessions and a local creator community group.</p>
+      <h2>What's next and thanks</h2>
+      <p>We started the community as Cursor Ghana, then became SpaceXAI Ghana, and we're now Build Ghana Community, part of the SpaceXSI community. The new name reflects our work across the country. We'll take our events to more cities and university campuses across Ghana, and we'll keep running hands-on events where builders and creators can learn, work together and share what they make.</p>
+      <p>Thank you to our campus partners, CSS KNUST and CSITSA at the University of Cape Coast; to Khaya AI, Aeero.ai and Amalitech for supporting the KNUST hackathon; to Kukun, Accra Innovation Center, the Google AI Community Center and One Corner Garden for hosting; and to Seevcash and Twellium for joining Creators Day as partners. Thank you also to Fido and the University of Ghana for welcoming the Cursor team, to the SpaceXSI community team for their support, and to all the mentors, judges, volunteers, speakers and everyone who came.</p>
+      <p>A special thanks to our speakers: Yash from the Cursor team, Rachel from Author Digital Labs, Blossom, who moderated, and Derrick Tsorme, who spoke at our online session.</p>
+      <p>The full Build Ghana Community 2026 impact report is available.</p>`,
+    excerpt:
+      "I ran seven in-person events with Build Ghana Community in 2026, across Accra, Kumasi and Cape Coast. Here's who helped, what we built and who came.",
+  },
 ];
 
 export function getNoteBySlug(slug: string): Note | undefined {
