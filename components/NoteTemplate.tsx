@@ -80,6 +80,7 @@ export default function NoteTemplate({
       <div
         className="note-content prose prose-lg max-w-none
           prose-headings:text-foreground prose-headings:font-semibold prose-headings:scroll-mt-24
+          prose-h2:mt-0 prose-h2:mb-4 prose-h2:text-[1.25rem] prose-h2:leading-snug
           prose-h3:mt-0 prose-h3:mb-4 prose-h3:text-[1.125rem] prose-h3:leading-snug
           prose-p:text-foreground prose-p:mt-0 prose-p:mb-0 prose-p:leading-[1.75]
           prose-p:text-[1.0625rem]
